@@ -1,0 +1,38 @@
+{% extends "book/base.html" %}
+
+{% block title %}작성{% endblock %}
+
+{% block script1 %}
+
+{% endblock %}
+
+{% block script2 %}
+{% endblock %}
+
+{% block contents %}
+    <h2>작성</h2>
+    <hr>
+    <form action="{% url 'book_regist' %}" method="post" name="frmBoard">
+        {% csrf_token %}
+        <div class="my-3">
+            <label for="user">제목:</label>
+            <input type="text" class="form-control" id="title" placeholder="제목을 입력하세요" name="title" required>
+        </div>
+
+
+        <div class="my-3">
+            <label for="subject">소개:</label>
+            <textarea class="form-control" rows="5" id="summary" placeholder="소개내용을 입력하세요" name="summary" required></textarea>
+        </div>
+
+
+        <div class="my-3">
+            <label for="content">가격:</label>
+            <input type="number" class="form-control" id="price" placeholder="가격을 입력하세요" name="price" required>
+        </div>
+
+
+        <button type="submit" class="btn btn-outline-dark">작성완료</button>
+        {# <a class="btn btn-outline-dark" href="{% url 'board_list' %}">목록</a> #}
+    </form>
+{% endblock %}

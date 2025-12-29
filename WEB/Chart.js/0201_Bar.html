@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chart Type</title>
+</head>
+<!--
+    https://www.chartjs.org/
+    2023.06 현재 최신 버젼 4.3.x
+
+    공식]
+    https://www.chartjs.org/docs/latest/charts/bar.html
+    https://github.com/chartjs/Chart.js/blob/master/docs/charts/bar.md
+
+    Bar Chart
+    https://www.chartjs3.com/docs/chart/chart-types/bar-chart/
+-->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<body>
+    <h2>Bar Chart</h2>
+    <div>
+        <!-- Chart 가 그려질 canvas -->
+        <canvas id="myChart"></canvas>
+    </div>
+
+    <div>
+        <canvas id="BarChart1"></canvas>
+    </div>
+</body>
+<script>
+    // Chart 가 그려질 element
+    const ctx = document.getElementById('myChart');
+
+    // new Chart(ctx, config);
+    new Chart(ctx, {
+        type: 'bar',
+        data: {
+            // label 와 datasets
+            labels: ['모카', '로켓', '두부', '먼지', '라온', '누렁'],
+            datasets: [
+                {
+                    label: '# of 배변',
+                    data: [12, 19, 3, 4, 2, 3],
+                    borderWidth: 1,
+                },
+                {
+                    label: 'xxxxx',
+                    data: [2, 3, 2, 1, 0, 1]
+                }
+            ],
+        },
+    });
+
+    /*
+       기본적인 config object 구조   https://www.chartjs.org/docs/latest/configuration/
+    
+       const config = {
+            type: 'line'
+            data: {}    // data structure  → https://www.chartjs.org/docs/latest/general/data-structures.html
+            options: {}
+            plugins: []
+        }
+    */
+</script>
+
+<script>
+    const barChart1 = document.getElementById('BarChart1');
+
+
+    const labels = ['1월', '2월', '3월', '4월', '5월', '6월', '7월'];
+    const data = {
+        labels: labels,
+        datasets: [{
+            label: '월매출',
+            data: [65, 59, 80, 81, 56, 55, 40],
+            backgroundColor: [
+                'rgba(255, 99, 132, 0.2)',
+                'rgba(255, 159, 64, 0.2)',
+                'rgba(255, 205, 86, 0.2)',
+                'rgba(75, 192, 192, 0.2)',
+                'rgba(54, 162, 235, 0.2)',
+                'rgba(153, 102, 255, 0.2)',
+                'rgba(201, 203, 207, 0.2)'
+            ],
+            borderColor: [
+                'rgb(255, 99, 132)',
+                'rgb(255, 159, 64)',
+                'rgb(255, 205, 86)',
+                'rgb(75, 192, 192)',
+                'rgb(54, 162, 235)',
+                'rgb(153, 102, 255)',
+                'rgb(201, 203, 207)'
+            ],
+            borderWidth: 1
+        }]
+    };
+
+
+
+
+    const config = {
+        type: 'bar',  // chart 종류
+        data: data, // 시각화할 데이터들
+        options: {
+            indexAxis: 'y',    // 수평 막대 그래프
+            scales: {
+                y: {
+                    beginAtZero: true
+                }
+            }
+        },
+    };
+
+
+    const chart1 = new Chart(barChart1, config);
+
+
+
+
+
+</script>
+
+<script>
+    // 데이터 변화에 따른 chart 의 변화를 보자    
+
+    function updateData(ms) {
+        // TODO
+    }
+
+    function asyncP() {
+        // TODO
+    }
+
+    asyncP();
+
+    setInterval(function() {
+        data.datasets[0].data = [];
+        for (i=0; i < 7; i++) {
+            data.datasets[0].data.push(Math.random() * 10 + 1);
+        }
+        chart1.update();
+    }, 2000);
+
+</script>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</html>

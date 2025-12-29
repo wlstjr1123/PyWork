@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}
+템플릿 상속 태그
+{% endblock %}
+
+{% block content %}
+<h1>{{ title }}</h1>
+<h3>{{ summary }}</h3>
+{{ block.super }} {# 부모쪽 content 가져올수 있다. #}
+{% endblock %}

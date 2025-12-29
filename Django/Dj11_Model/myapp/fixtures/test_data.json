@@ -1,0 +1,26 @@
+[
+    {
+        "model": "myapp.student",
+        "pk": 1,
+        "fields": {
+            "s_name": "김첨지",
+            "s_major": "고양고양",
+            "s_age": 12,
+            "s_grade": 4,
+            "s_gender": "F"
+        }
+    },
+    {
+        "model": "myapp.student",
+        "pk": 2,
+        "fields": {
+            "s_name": "박춘봉",
+            "s_major": "냥냥",
+            "s_age": 8,
+            "s_grade": 3
+        }
+    }
+]
+
+
+

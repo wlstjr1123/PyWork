@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>jQuery DOM연습</title>
+<style>
+   table {width: 500px;}
+   table, th, td{
+      border: 1px solid black;
+      border-collapse: collapse;
+      padding: 5px;
+      font-size: 1.2em;
+   }
+   th {width: 50%;}
+   th, td {
+      padding: 10px;
+   }
+   td{
+      background-color: orange;
+   }
+   
+   span, input{
+      display: inline-block; 
+      width: 100%;
+      font-size: 1.2em;
+      padding: 2px;
+      margin: 0;
+   }
+   
+   #table1 input {
+      border: none;
+   }
+   </style>
+</head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+<script>
+// Js009_DOM5_practice1.html의 동작을 jQuery 로 작성해보세요.
+
+$(document).ready(function(){
+  const $tbl = $('#table1');                                           // 테이블 캐시
+
+  // 초기화: span 텍스트를 input 값에 복사하고 input 숨김
+  $tbl.find('td').each(function(){
+    const $td  = $(this);
+    const text = $.trim($td.find('span').text());                      // 표시 문자열
+    $td.find('input').val(text).hide();                                // 값 복사 + input 숨김
+  });
+
+  // 편집 시작: span 클릭 → input 표시 + 포커스 (이벤트 위임)
+  $tbl.on('click', 'td span', function(){
+    const $td  = $(this).closest('td');
+    const $inp = $td.find('input');
+    $inp.data('old', $inp.val());                                      // Esc 취소 대비 원본 보관
+    $(this).hide();                                                    // span 숨김
+    $inp.show().focus().select();                                      // input 표시 + 포커스
+  });
+
+  // 키 처리: Enter → 저장(blur 트리거), Esc → 취소(원복 후 blur)
+  $tbl.on('keydown', 'td input', function(e){
+    if (e.key !== 'Enter' && e.key !== 'Escape') return;               // 다른 키는 무시
+    if (e.key === 'Escape') $(this).val($(this).data('old'));          // Esc → 원복
+    $(this).blur();                                                    // blur 로 최종 저장/종료
+  });
+
+  // 저장: blur 시 현재 input 값을 span 에 반영하고 input 숨김
+  $tbl.on('focusout', 'td input', function(){
+    const $inp = $(this);
+    const $spn = $inp.closest('td').find('span');
+    const v    = $.trim($inp.val());                                   // 공백 정리
+    $spn.text(v).show();                                               // span 갱신 + 표시
+    $inp.hide();                                                       // input 숨김
+  });
+
+   const params = new URLSearchParams(window.location.search);
+   const name = params.get('testText');
+   $('#ttt').text(name);
+
+});
+
+</script>
+
+<body>
+   <table id="table1">
+      <tr>
+         <th>이름</th>
+         <th>아이디</th>
+      </tr>
+      <tr>
+         <td>
+            <span id="ttt">홍길동</span>
+            <input type="text">
+         </td>
+         <td>
+            <span>Mr.Hong</span>
+            <input type="text">
+         </td>
+      </tr>
+   </table>   
+</div>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>AJAX API서울시 지하철 역사마스터정보</title>
+<style>
+table,th,td { border:1px solid black; border-collapse:collapse }
+th,td { padding:5px }
+</style>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+</head>
+<body>
+  <h1>서울시 역사 마스터 정보</h1>
+  <form>
+    start: <input type="number" id="start" value="1"><br>
+    end: <input type="number" id="end" value="5"><br>
+    <button type="button" id="btn_load">역사정보 가져오기</button>
+    <button type="button" id="btn_remove">지우기</button>
+  </form>
+  <br><br>
+
+  <h2>AJAX + XML</h2>
+  <table id="demoXML"></table>
+  <hr>
+  <h2>AJAX + JSON</h2>
+  <table id="demoJSON"></table>
+
+<script>
+var api_key = "52554a4f63676f6f3735697173586d";
+
+$(document).ready(function(){
+  $("#btn_load").on("click", function(){
+    // trim() 제거, 검증 없음 (비면 기본값만 대입)
+    const start = $('#start').val();
+    const end   = $('#end').val();
+
+    // XML
+    const urlXML  = `http://openapi.seoul.go.kr:8088/${api_key}/xml/subwayStationMaster/${start}/${end}/`;
+    $.ajax({
+      url: urlXML,
+      type: "GET",
+      cache: false,
+      dataType: "xml",
+      success: function(data, status){
+        if (status === "success") parseXML(data);
+      }
+    });
+
+    // JSON
+    const urlJSON = `http://openapi.seoul.go.kr:8088/${api_key}/json/subwayStationMaster/${start}/${end}/`;
+    $.ajax({
+      url: urlJSON,
+      type: "GET",
+      cache: false,
+      dataType: "json",
+      success: function(data, status){
+        if (status === "success") parseJSON(data);
+      }
+    });
+  });
+
+  $("#btn_remove").on("click", function(){
+    $("#demoXML").empty();
+    $("#demoJSON").empty();
+  });
+});
+
+// ===== XML 파서 =====
+function parseXML(xmlDOM) {
+  const rows = $(xmlDOM).find("row");
+  const table = [];
+  table.push("<tr><th>역명</th><th>아이디</th><th>호선</th><th>위도(LAT)</th><th>경도(LOT)</th></tr>");
+
+  rows.each(function(){
+    const $r = $(this);
+    table.push(`
+      <tr>
+        <td>${$r.find("BLDN_NM").text()}</td>
+        <td>${$r.find("BLDN_ID").text()}</td>
+        <td>${$r.find("ROUTE").text()}</td>
+        <td>${$r.find("LAT").text()}</td>
+        <td>${$r.find("LOT").text()}</td>
+      </tr>
+    `);
+  });
+
+  $("#demoXML").html(table.join("\n"));
+}
+
+// ===== JSON 파서 =====
+function parseJSON(jsonObj){
+  const data = (jsonObj && jsonObj.subwayStationMaster && jsonObj.subwayStationMaster.row) || [];
+  const table = [];
+  table.push("<tr><th>역명</th><th>아이디</th><th>호선</th><th>위도(LAT)</th><th>경도(LOT)</th></tr>");
+
+  for (const row of data){
+    table.push(`
+      <tr>
+        <td>${row.BLDN_NM}</td>
+        <td>${row.BLDN_ID}</td>
+        <td>${row.ROUTE}</td>
+        <td>${row.LAT}</td>
+        <td>${row.LOT}</td>
+      </tr>
+    `);
+  }
+
+  $("#demoJSON").html(table.join("\n"));
+}
+</script>
+
+</body>
+</html>

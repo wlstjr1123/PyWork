@@ -1,0 +1,51 @@
+{% extends "book/base.html" %}
+
+{% block title %}수정 - {{ book.title }}{% endblock %}
+
+{% block script1 %}
+{% endblock %}
+
+{% block script2 %}
+{% endblock %}
+
+{% block contents %}
+    {% if not book %}
+        <script>
+            alert('해당 정보가 삭제되거0나 없습니다.')
+            history.back();
+        </script>
+    {% else %}
+        <h2>수정</h2>
+        <hr>
+        <div class="mb-3 mt-3 clearfix">
+            <span class="float-start me-2">id: {{ book.id }}</span>
+            <span class="float-end ms-4">작성일: {{ book.reg_date|date:"Y-m-d H:i:s"}}</span>
+            <span class="float-end">조회수: {{ book.view_cnt }}</span>
+        </div>
+
+        <form action="{% url 'book_update' book.id %}" method="post" name="frmBook">
+            {% csrf_token %}
+            <!-- <input type="hidden" name="id" value="#"/> --> 
+            <div class="mb-3 mt-3">
+                <label for="title">제목:</label>
+                <input type="text" class="form-control" id="title" placeholder="제목을 입력하세요" name="title" value="{{ book.title }}" required>
+            </div>
+            <div class="mb-3 mt-3">
+                <label for="summary">소개:</label>
+                <textarea class="form-control" rows="5" id="summary" placeholder="소개내용을 입력하세요" name="summary">{{ book.summary }}</textarea>
+            </div>
+            <div class="mb-3 mt-3">
+                <label for="price">가격:</label>
+                <input type="number" class="form-control" id="price" placeholder="가격을 입력하세요" name="price" value="{{ book.price }}" required>
+            </div>
+
+            <!-- 하단 링크 -->
+            <div class="d-flex">
+                <button type="submit" class="btn btn-outline-dark">수정완료</button>
+                <button type="button" class="btn btn-outline-dark ms-1" onclick="history.back()">이전으로</button>
+                <a class="btn btn-outline-dark ms-1" href="{% url 'book_list' %}">목록</a>
+            </div>
+            <!-- 하단 링크 -->
+        </form>
+    {% endif %}
+{% endblock %}

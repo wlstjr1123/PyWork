@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RWD 연습</title>
+
+<style>
+	.clear{
+		clear: both;
+	}
+
+	* {
+		box-sizing: border-box;
+	}
+	
+
+	body {
+		border-spacing: 10px;
+	}
+
+	/* mobile first */
+	[class*="col-"]{
+		float: left;
+		padding: 15px;
+		margin: 5px 1px;
+	}
+
+	.a {
+		display: none;
+	}
+
+	.d {
+		height: 150px;
+	}
+
+	.col-m-1 {width: calc(8.33% - 2px); }  /* 1칸 짜리 폭 */
+	.col-m-2 {width: calc(16.66% - 2px); }  /* 2칸 짜리 폭 */
+	.col-m-3 {width: calc(25% - 2px);}
+	.col-m-4 {width: calc(33.33% - 2px);}
+	.col-m-5 {width: calc(41.66% - 2px);}
+	.col-m-6 {width: calc(50% - 2px);}
+	.col-m-7 {width: calc(58.33% - 2px);}
+	.col-m-8 {width: calc(66.66% - 2px);}
+	.col-m-9 {width: calc(75% - 2px);}
+	.col-m-10 {width: calc(83.33% - 2px);}
+	.col-m-11 {width: calc(91.66% - 2px);}
+	.col-m-12 {width: calc(100% - 2px);}
+
+	/* 브라우저 윈도우가 600 이상이면 적용 */
+	@media only screen and (min-width: 600px) {
+		.col-t-1 {width: calc(8.33% - 2px); }  /* 1칸 짜리 폭 */
+		.col-t-2 {width: calc(16.66% - 2px); }  /* 2칸 짜리 폭 */
+		.col-t-3 {width: calc(25% - 2px);}
+		.col-t-4 {width: calc(33.33% - 2px);}
+		.col-t-5 {width: calc(41.66% - 2px);}
+		.col-t-6 {width: calc(50% - 2px);}
+		.col-t-7 {width: calc(58.33% - 2px);}
+		.col-t-8 {width: calc(66.66% - 2px);}
+		.col-t-9 {width: calc(75% - 2px);}
+		.col-t-10 {width: calc(83.33% - 2px);}
+		.col-t-11 {width: calc(91.66% - 2px);}
+		.col-t-12 {width: calc(100% - 2px);}
+
+		.a {display: inline;}
+
+		.c {height: 150px;}
+
+		.d {height: 150px;}
+
+		.e {height: 75px; margin-bottom: 0;}
+
+		.f {height: 75px; margin-top: 0;}
+	}
+
+	/* 브라우저 윈도우가 768 이상이면 적용 */
+	@media only screen and (min-width: 768px) {
+		.col-1 {width: calc(8.33% - 2px); }  /* 1칸 짜리 폭 */
+		.col-2 {width: calc(16.66% - 2px); }  /* 2칸 짜리 폭 */
+		.col-3 {width: calc(25% - 2px);}
+		.col-4 {width: calc(33.33% - 2px);}
+		.col-5 {width: calc(41.66% - 2px);}
+		.col-6 {width: calc(50% - 2px);}
+		.col-7 {width: calc(58.33% - 2px);}
+		.col-8 {width: calc(66.66% - 2px);}
+		.col-9 {width: calc(75% - 2px);}
+		.col-10 {width: calc(83.33% - 2px);}
+		.col-11 {width: calc(91.66% - 2px);}
+		.col-12 {width: calc(100% - 2px);}
+
+		.c {height: 170px;}
+
+		.d {height: 170px;}
+
+		.e {height: 50px; margin: 5px 1px;}
+
+		.f {height: 50px; margin: 5px 1px;}
+
+		.g {height: 50px;}
+	}
+
+</style>
+    
+</head>
+<body>
+
+	<div class="a col-m-12 col-t-2 col-4" style="background-color: lightsteelblue;">A: 4</div>
+
+	<div class="col-m-12 col-t-10 col-8" style="background-color: blueviolet;">B: 8</div>
+
+	<div class="c col-m-12 col-t-2 col-2" style="background-color: cyan;">C: 2</div>
+
+	<div class="d col-m-12 col-t-8 col-6" style="border: 1px solid gray;">D: 6</div>
+
+	<div class="e col-m-4 col-t-2 col-4" style="background-color: sienna;">E: 4</div>
+
+	<div class="f col-m-4 col-t-2 col-4" style="background-color: darkgreen;">F: 4</div>
+
+	<div class="g col-m-4 col-t-3 col-4" style="background-color: chocolate;">G: 4</div>
+
+	<div class="col-m-12 col-t-9 col-12" style="background-color: darkorange;">H: 12</div>
+
+	<div class="clear"></div>
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

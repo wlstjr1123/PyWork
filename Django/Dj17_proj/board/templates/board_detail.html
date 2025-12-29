@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block contents %}
+<div class="row mt-5">
+    <div class="col-12">
+        <div class="form-group">
+            <label for="title">작성자</label>
+            <input type="text" class="form-control" id="title" value="{{post.writer.username}}" readonly/>
+            <label for="title">제목</label>
+            <input type="text" class="form-control" id="title" value="{{post.title}}" readonly/>
+            <label for="contents">내용</label>
+            <textarea class="form-control" id="contents" readonly>{{post.contents}}</textarea>
+            <label for="tags">태그</label>
+            <span id="tags" class="form-control">
+                {{ post.tags.all|join:", " }}
+            </span>
+        </div>
+        <div class="mt-3">
+            <a class="btn btn-primary" href='{% url "Board:board_list" %}'>목록</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

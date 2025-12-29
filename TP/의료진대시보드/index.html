@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>간호사 메인 대시보드 V2</title>
+    <link rel="stylesheet" href="style_v2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="dashboard-header-v2">
+        <h1>👩‍⚕️ 간호 업무 관리 대시보드</h1>
+        <p>환자 우선순위 및 실시간 상태 모니터링</p>
+    </header>
+
+    <div class="widget-container">
+        <div class="data-widget treatment-widget">
+            <h3>치료 현황</h3>
+            <div class="chart-placeholder">치료 진행 6 / 완료 6</div>
+            <p class="widget-detail">총 12건 중 50% 완료</p>
+        </div>
+        <div class="data-widget lab-widget">
+            <h3>검사 현황</h3>
+            <div class="chart-placeholder">검사 진행 3 / 완료 3</div>
+            <p class="widget-detail">총 6건 중 50% 완료</p>
+        </div>
+        <div class="data-widget urgent-widget">
+            <h3>긴급 대기 환자</h3>
+            <div class="urgent-count">2명</div>
+            <p class="widget-detail">대기 시간 30분 초과</p>
+        </div>
+    </div>
+
+    <div class="patient-list-container-v2">
+        <section class="list-section-v2">
+            <h2 class="section-title-v2 treatment-color">치료 대기 (Treatment Queue)</h2>
+            <table class="patient-table-v2">
+                <thead>
+                    <tr>
+                        <th>우선순위</th>
+                        <th>이름(나이/성별)</th>
+                        <th>담당의사</th>
+                        <th>상태</th>
+                        <th>액션</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="priority-low">
+                        <td>Medium</td>
+                        <td>홍길동1 (45/남)</td>
+                        <td>홍길동2</td>
+                        <td><span class="status-tag tag-pending">대기 중</span></td>
+                        <td><button class="action-btn btn-start">치료 시작</button></td>
+                    </tr>
+                    <tr class="priority-low">
+                        <td>Medium</td>
+                        <td>홍길동2 (45/여)</td>
+                        <td>홍길동3</td>
+                        <td><span class="status-tag tag-progress">진행 중</span></td>
+                        <td><button class="action-btn btn-complete" disabled>치료 완료 처리</button></td>
+                    </tr>
+                    <tr class="priority-low completed-row">
+                        <td>Low</td>
+                        <td>홍길동4 (45/남)</td>
+                        <td>홍길동2</td>
+                        <td><span class="status-tag tag-completed">완료</span></td>
+                        <td><button class="action-btn btn-view">기록 보기</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="list-section-v2">
+            <h2 class="section-title-v2 lab-color">검사 대기 (Lab Test Queue)</h2>
+            <table class="patient-table-v2">
+                <thead>
+                    <tr>
+                        <th>우선순위</th>
+                        <th>이름(나이/성별)</th>
+                        <th>담당의사</th>
+                        <th>상태</th>
+                        <th>액션</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="priority-high">
+                        <td>**High**</td>
+                        <td>홍길동1 (45/남)</td>
+                        <td>홍길동2</td>
+                        <td><span class="status-tag tag-pending">대기 중</span></td>
+                        <td><button class="action-btn btn-start">검사 시작</button></td>
+                    </tr>
+                    <tr class="priority-medium">
+                        <td>Medium</td>
+                        <td><span class="alert-name">홍길동2 (45/여)</span></td>
+                        <td>홍길동3</td>
+                        <td><span class="status-tag tag-sampled">채취 완료</span></td>
+                        <td><button class="action-btn btn-confirm">결과 확인</button></td>
+                    </tr>
+                    <tr class="priority-low completed-row">
+                        <td>Low</td>
+                        <td>홍길동4 (45/남)</td>
+                        <td>홍길동2</td>
+                        <td><span class="status-tag tag-completed">완료</span></td>
+                        <td><button class="action-btn btn-view">기록 보기</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+</body>
+</html>

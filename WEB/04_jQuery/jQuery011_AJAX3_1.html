@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>jQuery + AJAX</title>
+<style>
+table,th,td {
+  border : 1px solid black;
+  border-collapse: collapse;
+}
+th,td {
+  padding: 5px;
+}
+</style>
+</head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+<body>
+<h3>$.ajax() : 서울시 지하철 승하차 인원 정보</h3>
+<form>
+날짜 (yyyyMMdd): <input type="text" name="date" id="date" value="20181001"/><br><br>
+
+<button id="btn_load" type="button"">승하차정보 가져오기</button>
+<button id="btn_remove" type="button"">지우기</button>
+</form>
+<br><br>
+<h2>AJAX + XML</h2>
+<table id="demoXML"></table>
+<hr>
+<h2>AJAX + JSON</h2>
+<table id="demoJSON"></table>
+<script>
+/*
+$.ajax() 함수
+  jQuery 내의 모든 AJAX 관련 함수는 내부적으로 $.ajax()를 호출한다
+  load(), get(), post() 등을 사용하지 못하는 경우는 $.ajax() 를 사용하면 된다.
+
+[참조]
+http://api.jquery.com/jquery.ajax/
+https://www.w3schools.com/jquery/ajax_ajax.asp
+
+
+[구문]
+$.ajax({name:value, name:value, ... })
+
+위 name:value 에 전달되어질 주요 name 들은 다음과 같다
+
+url ★: request 보낼 url
+
+type ★ : "GET" 혹은 "POST"
+
+data : request 에 전송할 데이터, object 타입, POST 방식인 경우 여기에 넘겨야 한다
+	ex) data : {"id" : "scott", "pw" : "tiger"}
+
+headers : request header 에 담아 보낼 데이터
+	ex) header : {'name': 'value'}
+
+cache : 이전의 동일 url 로 request 한결과를 cache 할지 여부 (디폴트값은 true!)
+
+async : 비동기 여부 (디폴트값은 true)
+
+contentType : 서버에 데이터 전송시 사용할 content type
+		디폴트는 "application/x-www-form-urlencoded"
+
+success(result,status,xhr) ★ : 
+	request 성공한 경우 수행하는 함수
+	- result - response 받은 데이터, 
+	           JSON 인 경우 이미 파싱 완료되어 JSON object 상태!
+	           XML 인 경우 이미 파싱 완료되어 DOM object 상태!
+	- status - response status 값
+	- xhr - XMLHttpRequest
+
+error(xhr,status,error) :
+	request 실패한 경우 수행하는 함수
+
+beforeSend(xhr) :
+	request 직전에 수행하는 함수
+
+complete(xhr,status) :
+	request 처리 종료후 수행하는 함수, success / error 함수 끝난후.
+	
+dataFilter(data,type) :
+	response 갓 받은 데이터 (raw data)를 처리할때 수행하는 함수
+	
+*/
+
+var api_key = "6f6f537761776c733432786762436a";
+ 
+ $(document).ready(function(){
+	 $("#btn_load").click(function(){
+		 var date = $('#date').val().trim();
+		 var url;
+		 
+		 // XML
+		 url = `http://openapi.seoul.go.kr:8088/${api_key}/xml/CardSubwayStatsNew/1/5/${date}`;
+		
+		$.ajax({
+			url: url,
+			type: "GET",
+			cache: false,
+			success: function(data, status) {
+				(status == 'success') && parseXML(data);
+			},
+		});
+		 
+		 
+		 
+		// JSON
+		url = `http://openapi.seoul.go.kr:8088/${api_key}/json/CardSubwayStatsNew/1/5/${date}`;
+		 
+		$.ajax({
+			url: url,
+			type: 'GET',
+			cache: false,
+			success: function(data, status) {
+				(status == 'success') && parseJSON(data);
+			}
+		});
+		
+	 });
+	 
+	 $("#btn_remove").click(function(){
+		$("#demoXML").empty();
+		$("#demoJSON").empty();
+	 });
+ });
+ 
+ function parseXML(xmlDOM) {
+	// ↓ jQuery 사용 버젼으로 수정해보기
+	const table = [];
+	table.push("<tr><th>호선</th><th>역명</th><th>승차인원</th><th>하차인원</th></tr>");
+
+	$(xmlDOM).find('row').each(function() {
+		table.push(`
+			<tr>
+				<td>${$(this).find("SBWY_ROUT_LN_NM").text()}</td>
+				<td>${$(this).find("SBWY_STNS_NM").text()}</td>
+				<td>${$(this).find("GTON_TNOPE").text()}</td>
+				<td>${$(this).find("GTOFF_TNOPE").text()}</td>
+			</tr>
+		`);
+	});
+
+	// for(row of xmlDOM.getElementsByTagName("row")){
+	// 	table.push(`
+	// 	<tr>
+	// 		<td>${row.getElementsByTagName("SBWY_ROUT_LN_NM")[0].childNodes[0].nodeValue}</td>
+	// 		<td>${row.getElementsByTagName("SBWY_STNS_NM")[0].childNodes[0].nodeValue}</td>
+	// 		<td>${row.getElementsByTagName("GTON_TNOPE")[0].childNodes[0].nodeValue}</td>
+	// 		<td>${row.getElementsByTagName("GTOFF_TNOPE")[0].childNodes[0].nodeValue}</td>		</tr>
+	// 	`);
+	// }
+	// document.getElementById('demoXML').innerHTML = table.join('\n');
+
+	$('#demoXML').html(table.join('\n'));
+}
+
+function parseJSON(jsonObj) {
+	// ↓ jQuery 사용 버젼으로 수정해보기
+	const table = [];
+	table.push("<tr><th>호선</th><th>역명</th><th>승차인원</th><th>하차인원</th></tr>");
+	for(row of jsonObj.CardSubwayStatsNew.row){
+		table.push(`
+		<tr>
+			<td>${row.SBWY_ROUT_LN_NM}</td>
+			<td>${row.SBWY_STNS_NM}</td>
+			<td>${row.GTON_TNOPE}</td>
+			<td>${row.GTOFF_TNOPE}</td>
+		</tr>
+		`);
+	}
+	// document.getElementById('demoJSON').innerHTML = table.join('\n');
+
+	$('#demoJSON').html(table.join('\n'));
+}
+</script>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

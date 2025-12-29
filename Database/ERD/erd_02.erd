@@ -1,0 +1,1013 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 2000,
+    "height": 2000,
+    "scrollTop": -589.6667,
+    "scrollLeft": -502,
+    "zoomLevel": 0.73,
+    "show": 511,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "TFnTwP8yR43F4L7BGwdKw",
+      "hRyGECnSNUZnGjQRZUMbc",
+      "eNzPLbr-vkqNoA-GCXX6w",
+      "kboXXxW2CVMWqoppanMJ7",
+      "1wiJ4LE2XG3qCeozP8HuL"
+    ],
+    "relationshipIds": [
+      "q1bV_0LB8p_jZN3XDGsbN",
+      "3mwkr_Y31lbPwgANylfw0",
+      "JBwXBsMMUJDScH5ctaeEa",
+      "7EQHIESV7ksdf8IWnL6e8",
+      "NlRvoRPdKT6WXFFDgLvgO"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "TFnTwP8yR43F4L7BGwdKw": {
+        "id": "TFnTwP8yR43F4L7BGwdKw",
+        "name": "student",
+        "comment": "학생",
+        "columnIds": [
+          "2AmsUT4_lRSSkjwjCPqam",
+          "TL4mQwNYqNN21q5xEnzhZ",
+          "ZJ7D-03amB-YBPDZkOH8_",
+          "R1bLQJttprQOwe95iZft9",
+          "U3LP9K1xoSTRaqZMtb6OG",
+          "Ie5kUbd9Ei2Df-6i23uer",
+          "qLGMCWNPWsJNvFIPtR0la"
+        ],
+        "seqColumnIds": [
+          "2AmsUT4_lRSSkjwjCPqam",
+          "TL4mQwNYqNN21q5xEnzhZ",
+          "ZJ7D-03amB-YBPDZkOH8_",
+          "R1bLQJttprQOwe95iZft9",
+          "U3LP9K1xoSTRaqZMtb6OG",
+          "Ie5kUbd9Ei2Df-6i23uer",
+          "qLGMCWNPWsJNvFIPtR0la"
+        ],
+        "ui": {
+          "x": 264.7751,
+          "y": 792.0568,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1758598171201,
+          "createAt": 1758595904841
+        }
+      },
+      "hRyGECnSNUZnGjQRZUMbc": {
+        "id": "hRyGECnSNUZnGjQRZUMbc",
+        "name": "study",
+        "comment": " 학과",
+        "columnIds": [
+          "xQ8Flst1Or7vXQluRWbPF",
+          "syMBLL8ENY0Vi8NenjcRs",
+          "WBgDRNhAM2anod-57eVep",
+          "WJLXOwvm0BlMshB2xQS22"
+        ],
+        "seqColumnIds": [
+          "xQ8Flst1Or7vXQluRWbPF",
+          "syMBLL8ENY0Vi8NenjcRs",
+          "WBgDRNhAM2anod-57eVep",
+          "WJLXOwvm0BlMshB2xQS22",
+          "aSlB80O5HV3-gOJgnazxq"
+        ],
+        "ui": {
+          "x": 527.6189,
+          "y": 1142.3845,
+          "zIndex": 77,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1758597562841,
+          "createAt": 1758596237617
+        }
+      },
+      "eNzPLbr-vkqNoA-GCXX6w": {
+        "id": "eNzPLbr-vkqNoA-GCXX6w",
+        "name": "professor",
+        "comment": "교수",
+        "columnIds": [
+          "455WipR_ulewpqlP185jq",
+          "3tGlaIg86bU8SVPmau4ym",
+          "Y1o4misQgS69tecNWBF09",
+          "VaCnD2HA6peVAmWLYZIKu",
+          "fFg7yOm06cIERcfIJEuqz",
+          "0Ed44VwjnC9o18MpX3V5y",
+          "AnxfUeUtXJO0wlVTGD4Lm",
+          "0tM-02Swyz9fygdE4aSIx"
+        ],
+        "seqColumnIds": [
+          "455WipR_ulewpqlP185jq",
+          "3tGlaIg86bU8SVPmau4ym",
+          "Y1o4misQgS69tecNWBF09",
+          "VaCnD2HA6peVAmWLYZIKu",
+          "fFg7yOm06cIERcfIJEuqz",
+          "0Ed44VwjnC9o18MpX3V5y",
+          "AnxfUeUtXJO0wlVTGD4Lm",
+          "0tM-02Swyz9fygdE4aSIx"
+        ],
+        "ui": {
+          "x": 1253.4574,
+          "y": 1111.4523,
+          "zIndex": 126,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1758597564257,
+          "createAt": 1758596638382
+        }
+      },
+      "kboXXxW2CVMWqoppanMJ7": {
+        "id": "kboXXxW2CVMWqoppanMJ7",
+        "name": "subject",
+        "comment": "강좌",
+        "columnIds": [
+          "VMnxFkpMEVbC-2MFoIq02",
+          "QoPmeOxrm-07VbDsdKOLy",
+          "tkvKfNL0vPkqA-nlxyymQ",
+          "ovLKWM16AW9rMfK5afF-W",
+          "w9P5K7QmLCpaGDuzW0KA1",
+          "41zbdpHnW4l6uYAAgu_rA",
+          "yrLpw8PFRoXPvz8mk8_LD"
+        ],
+        "seqColumnIds": [
+          "VMnxFkpMEVbC-2MFoIq02",
+          "QoPmeOxrm-07VbDsdKOLy",
+          "tkvKfNL0vPkqA-nlxyymQ",
+          "ovLKWM16AW9rMfK5afF-W",
+          "w9P5K7QmLCpaGDuzW0KA1",
+          "41zbdpHnW4l6uYAAgu_rA",
+          "yrLpw8PFRoXPvz8mk8_LD"
+        ],
+        "ui": {
+          "x": 1396.4968,
+          "y": 798.7391,
+          "zIndex": 217,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1758597541637,
+          "createAt": 1758596878876
+        }
+      },
+      "1wiJ4LE2XG3qCeozP8HuL": {
+        "id": "1wiJ4LE2XG3qCeozP8HuL",
+        "name": "attend_class",
+        "comment": "수강",
+        "columnIds": [
+          "ElnM0BLEcSLj5drJ3CRx7",
+          "okcRnE7ZoigGz97heNQTS"
+        ],
+        "seqColumnIds": [
+          "2IuN7WhUS87IamDRfxmSS",
+          "ElnM0BLEcSLj5drJ3CRx7",
+          "okcRnE7ZoigGz97heNQTS",
+          "zHoV2inGRfNAmP3squ0kv"
+        ],
+        "ui": {
+          "x": 825.8839,
+          "y": 853.2087,
+          "zIndex": 282,
+          "widthName": 66,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1758598173357,
+          "createAt": 1758597183781
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "2AmsUT4_lRSSkjwjCPqam": {
+        "id": "2AmsUT4_lRSSkjwjCPqam",
+        "tableId": "TFnTwP8yR43F4L7BGwdKw",
+        "name": "studno",
+        "comment": "학번",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597608994,
+          "createAt": 1758595920392
+        }
+      },
+      "TL4mQwNYqNN21q5xEnzhZ": {
+        "id": "TL4mQwNYqNN21q5xEnzhZ",
+        "tableId": "TFnTwP8yR43F4L7BGwdKw",
+        "name": "jumin",
+        "comment": "주민번호",
+        "dataType": "VARCHAR(14)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596682779,
+          "createAt": 1758595971230
+        }
+      },
+      "ZJ7D-03amB-YBPDZkOH8_": {
+        "id": "ZJ7D-03amB-YBPDZkOH8_",
+        "tableId": "TFnTwP8yR43F4L7BGwdKw",
+        "name": "name",
+        "comment": "이름",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596122148,
+          "createAt": 1758596072318
+        }
+      },
+      "R1bLQJttprQOwe95iZft9": {
+        "id": "R1bLQJttprQOwe95iZft9",
+        "tableId": "TFnTwP8yR43F4L7BGwdKw",
+        "name": "grade",
+        "comment": "학년",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596183322,
+          "createAt": 1758596123398
+        }
+      },
+      "U3LP9K1xoSTRaqZMtb6OG": {
+        "id": "U3LP9K1xoSTRaqZMtb6OG",
+        "tableId": "TFnTwP8yR43F4L7BGwdKw",
+        "name": "phone_num",
+        "comment": "전화번호",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 65,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596474695,
+          "createAt": 1758596146142
+        }
+      },
+      "Ie5kUbd9Ei2Df-6i23uer": {
+        "id": "Ie5kUbd9Ei2Df-6i23uer",
+        "tableId": "TFnTwP8yR43F4L7BGwdKw",
+        "name": "address",
+        "comment": "주소",
+        "dataType": "VARCHAR(30)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596712127,
+          "createAt": 1758596194318
+        }
+      },
+      "xQ8Flst1Or7vXQluRWbPF": {
+        "id": "xQ8Flst1Or7vXQluRWbPF",
+        "tableId": "hRyGECnSNUZnGjQRZUMbc",
+        "name": "studyno",
+        "comment": "학과번호",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597611475,
+          "createAt": 1758596389229
+        }
+      },
+      "syMBLL8ENY0Vi8NenjcRs": {
+        "id": "syMBLL8ENY0Vi8NenjcRs",
+        "tableId": "hRyGECnSNUZnGjQRZUMbc",
+        "name": "tell_num",
+        "comment": "전화번호",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596555985,
+          "createAt": 1758596435454
+        }
+      },
+      "WBgDRNhAM2anod-57eVep": {
+        "id": "WBgDRNhAM2anod-57eVep",
+        "tableId": "hRyGECnSNUZnGjQRZUMbc",
+        "name": "office",
+        "comment": "사무실",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596558777,
+          "createAt": 1758596501645
+        }
+      },
+      "WJLXOwvm0BlMshB2xQS22": {
+        "id": "WJLXOwvm0BlMshB2xQS22",
+        "tableId": "hRyGECnSNUZnGjQRZUMbc",
+        "name": "name",
+        "comment": "학과명",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596563208,
+          "createAt": 1758596522478
+        }
+      },
+      "qLGMCWNPWsJNvFIPtR0la": {
+        "id": "qLGMCWNPWsJNvFIPtR0la",
+        "tableId": "TFnTwP8yR43F4L7BGwdKw",
+        "name": "studyno",
+        "comment": "학과번호",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596605728,
+          "createAt": 1758596605728
+        }
+      },
+      "455WipR_ulewpqlP185jq": {
+        "id": "455WipR_ulewpqlP185jq",
+        "tableId": "eNzPLbr-vkqNoA-GCXX6w",
+        "name": "profno",
+        "comment": "교수번호",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597613081,
+          "createAt": 1758596652836
+        }
+      },
+      "3tGlaIg86bU8SVPmau4ym": {
+        "id": "3tGlaIg86bU8SVPmau4ym",
+        "tableId": "eNzPLbr-vkqNoA-GCXX6w",
+        "name": "jumin",
+        "comment": "주민번호",
+        "dataType": "VARCHAR(14)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596720159,
+          "createAt": 1758596668549
+        }
+      },
+      "Y1o4misQgS69tecNWBF09": {
+        "id": "Y1o4misQgS69tecNWBF09",
+        "tableId": "eNzPLbr-vkqNoA-GCXX6w",
+        "name": "address",
+        "comment": "주소",
+        "dataType": "VARCHAR(30)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596723595,
+          "createAt": 1758596696444
+        }
+      },
+      "VaCnD2HA6peVAmWLYZIKu": {
+        "id": "VaCnD2HA6peVAmWLYZIKu",
+        "tableId": "eNzPLbr-vkqNoA-GCXX6w",
+        "name": "name",
+        "comment": "이름",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596741110,
+          "createAt": 1758596714413
+        }
+      },
+      "fFg7yOm06cIERcfIJEuqz": {
+        "id": "fFg7yOm06cIERcfIJEuqz",
+        "tableId": "eNzPLbr-vkqNoA-GCXX6w",
+        "name": "position",
+        "comment": "직위",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596819052,
+          "createAt": 1758596741235
+        }
+      },
+      "0Ed44VwjnC9o18MpX3V5y": {
+        "id": "0Ed44VwjnC9o18MpX3V5y",
+        "tableId": "eNzPLbr-vkqNoA-GCXX6w",
+        "name": "phone_num",
+        "comment": "전화번호",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 65,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596834094,
+          "createAt": 1758596748668
+        }
+      },
+      "AnxfUeUtXJO0wlVTGD4Lm": {
+        "id": "AnxfUeUtXJO0wlVTGD4Lm",
+        "tableId": "eNzPLbr-vkqNoA-GCXX6w",
+        "name": "hiredate",
+        "comment": "임용연도",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596826724,
+          "createAt": 1758596758868
+        }
+      },
+      "aSlB80O5HV3-gOJgnazxq": {
+        "id": "aSlB80O5HV3-gOJgnazxq",
+        "tableId": "hRyGECnSNUZnGjQRZUMbc",
+        "name": "studyno",
+        "comment": "학과번호",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596858010,
+          "createAt": 1758596858010
+        }
+      },
+      "0tM-02Swyz9fygdE4aSIx": {
+        "id": "0tM-02Swyz9fygdE4aSIx",
+        "tableId": "eNzPLbr-vkqNoA-GCXX6w",
+        "name": "studyno",
+        "comment": "학과번호",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758596868848,
+          "createAt": 1758596868848
+        }
+      },
+      "VMnxFkpMEVbC-2MFoIq02": {
+        "id": "VMnxFkpMEVbC-2MFoIq02",
+        "tableId": "kboXXxW2CVMWqoppanMJ7",
+        "name": "subjectno",
+        "comment": "강좌번호",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597615561,
+          "createAt": 1758596899452
+        }
+      },
+      "QoPmeOxrm-07VbDsdKOLy": {
+        "id": "QoPmeOxrm-07VbDsdKOLy",
+        "tableId": "kboXXxW2CVMWqoppanMJ7",
+        "name": "name",
+        "comment": "강좌명",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597100124,
+          "createAt": 1758596918803
+        }
+      },
+      "tkvKfNL0vPkqA-nlxyymQ": {
+        "id": "tkvKfNL0vPkqA-nlxyymQ",
+        "tableId": "kboXXxW2CVMWqoppanMJ7",
+        "name": "score",
+        "comment": "학점수",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597103604,
+          "createAt": 1758596922925
+        }
+      },
+      "ovLKWM16AW9rMfK5afF-W": {
+        "id": "ovLKWM16AW9rMfK5afF-W",
+        "tableId": "kboXXxW2CVMWqoppanMJ7",
+        "name": "personnel",
+        "comment": "수강인원",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597106207,
+          "createAt": 1758596923556
+        }
+      },
+      "w9P5K7QmLCpaGDuzW0KA1": {
+        "id": "w9P5K7QmLCpaGDuzW0KA1",
+        "tableId": "kboXXxW2CVMWqoppanMJ7",
+        "name": "room",
+        "comment": "강의실",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597110963,
+          "createAt": 1758596924028
+        }
+      },
+      "41zbdpHnW4l6uYAAgu_rA": {
+        "id": "41zbdpHnW4l6uYAAgu_rA",
+        "tableId": "kboXXxW2CVMWqoppanMJ7",
+        "name": "date",
+        "comment": "연도",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597088275,
+          "createAt": 1758596924293
+        }
+      },
+      "yrLpw8PFRoXPvz8mk8_LD": {
+        "id": "yrLpw8PFRoXPvz8mk8_LD",
+        "tableId": "kboXXxW2CVMWqoppanMJ7",
+        "name": "profno",
+        "comment": "교수번호",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597143659,
+          "createAt": 1758597143659
+        }
+      },
+      "2IuN7WhUS87IamDRfxmSS": {
+        "id": "2IuN7WhUS87IamDRfxmSS",
+        "tableId": "1wiJ4LE2XG3qCeozP8HuL",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597246443,
+          "createAt": 1758597246443
+        }
+      },
+      "ElnM0BLEcSLj5drJ3CRx7": {
+        "id": "ElnM0BLEcSLj5drJ3CRx7",
+        "tableId": "1wiJ4LE2XG3qCeozP8HuL",
+        "name": "studno",
+        "comment": "학번",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597287615,
+          "createAt": 1758597287615
+        }
+      },
+      "okcRnE7ZoigGz97heNQTS": {
+        "id": "okcRnE7ZoigGz97heNQTS",
+        "tableId": "1wiJ4LE2XG3qCeozP8HuL",
+        "name": "subjectno",
+        "comment": "강좌번호",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597301782,
+          "createAt": 1758597301782
+        }
+      },
+      "zHoV2inGRfNAmP3squ0kv": {
+        "id": "zHoV2inGRfNAmP3squ0kv",
+        "tableId": "1wiJ4LE2XG3qCeozP8HuL",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758597552057,
+          "createAt": 1758597552057
+        }
+      }
+    },
+    "relationshipEntities": {
+      "q1bV_0LB8p_jZN3XDGsbN": {
+        "id": "q1bV_0LB8p_jZN3XDGsbN",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "hRyGECnSNUZnGjQRZUMbc",
+          "columnIds": [
+            "xQ8Flst1Or7vXQluRWbPF"
+          ],
+          "x": 527.6189,
+          "y": 1218.3845,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "TFnTwP8yR43F4L7BGwdKw",
+          "columnIds": [
+            "qLGMCWNPWsJNvFIPtR0la"
+          ],
+          "x": 483.7751,
+          "y": 1016.0568,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1758596605728,
+          "createAt": 1758596605728
+        }
+      },
+      "ZoPUxjuHa2d7DC9gKMLER": {
+        "id": "ZoPUxjuHa2d7DC9gKMLER",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "hRyGECnSNUZnGjQRZUMbc",
+          "columnIds": [
+            "xQ8Flst1Or7vXQluRWbPF"
+          ],
+          "x": 386,
+          "y": 408,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "hRyGECnSNUZnGjQRZUMbc",
+          "columnIds": [
+            "aSlB80O5HV3-gOJgnazxq"
+          ],
+          "x": 481,
+          "y": 428,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1758596858010,
+          "createAt": 1758596858010
+        }
+      },
+      "3mwkr_Y31lbPwgANylfw0": {
+        "id": "3mwkr_Y31lbPwgANylfw0",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "hRyGECnSNUZnGjQRZUMbc",
+          "columnIds": [
+            "xQ8Flst1Or7vXQluRWbPF"
+          ],
+          "x": 960.6189,
+          "y": 1218.3845,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "eNzPLbr-vkqNoA-GCXX6w",
+          "columnIds": [
+            "0tM-02Swyz9fygdE4aSIx"
+          ],
+          "x": 1253.4574,
+          "y": 1235.4523,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1758596868848,
+          "createAt": 1758596868848
+        }
+      },
+      "JBwXBsMMUJDScH5ctaeEa": {
+        "id": "JBwXBsMMUJDScH5ctaeEa",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "eNzPLbr-vkqNoA-GCXX6w",
+          "columnIds": [
+            "455WipR_ulewpqlP185jq"
+          ],
+          "x": 1472.4574,
+          "y": 1111.4523,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "kboXXxW2CVMWqoppanMJ7",
+          "columnIds": [
+            "yrLpw8PFRoXPvz8mk8_LD"
+          ],
+          "x": 1612.9968,
+          "y": 1022.7391,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1758597143659,
+          "createAt": 1758597143659
+        }
+      },
+      "7EQHIESV7ksdf8IWnL6e8": {
+        "id": "7EQHIESV7ksdf8IWnL6e8",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "TFnTwP8yR43F4L7BGwdKw",
+          "columnIds": [
+            "2AmsUT4_lRSSkjwjCPqam"
+          ],
+          "x": 702.7751000000001,
+          "y": 904.0568,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "1wiJ4LE2XG3qCeozP8HuL",
+          "columnIds": [
+            "ElnM0BLEcSLj5drJ3CRx7"
+          ],
+          "x": 825.8839,
+          "y": 905.2087,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1758597287615,
+          "createAt": 1758597287615
+        }
+      },
+      "NlRvoRPdKT6WXFFDgLvgO": {
+        "id": "NlRvoRPdKT6WXFFDgLvgO",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "kboXXxW2CVMWqoppanMJ7",
+          "columnIds": [
+            "VMnxFkpMEVbC-2MFoIq02"
+          ],
+          "x": 1396.4968,
+          "y": 910.7391,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "1wiJ4LE2XG3qCeozP8HuL",
+          "columnIds": [
+            "okcRnE7ZoigGz97heNQTS"
+          ],
+          "x": 1243.8839,
+          "y": 905.2087,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1758597301782,
+          "createAt": 1758597301782
+        }
+      }
+    },
+    "indexEntities": {},
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}

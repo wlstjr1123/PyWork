@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <title>{{title}}</title>
+</head>
+<body>
+    <h1>{{title}}</h1>
+    <h3>{{summary}}</h3>
+
+    <h4>if</h4>
+    {% comment %}
+        구문: if 변수
+          변수가 '존재'하며, 'not empty' 이어야 <<true>> 다
+          ==, !=, <, >, <=, >=, in, not in, is, and, or, is not  연산자 사용 가능
+    {% endcomment %}
+
+    {% if team_kim %} {# 없거나 비어 있으면 false #}
+        <p>Number of team_kim: {{ team_kim | length }}</p>
+    {% endif %} {# 반드시 endif 로 마무리 해야 한다. #}
+
+    {% if team_park %} {# 없거나 비어 있으면 false #}
+        <p>Number of team_kim: {{ team_kim | length }}</p>
+    {% elif short_track %}
+        <p>Number of short_track: {{ short_track | length }}</p>
+    {% else %}
+        <p>team_park 선수가 없습니다.</p>
+    {% endif %} {# 반드시 endif 로 마무리 해야 한다. #}
+
+
+    {% if team_kim.0 == '김은정' %}
+        <p>주장은 {{ team_kim.0 }} 맞습니다.</p>
+    {% endif %}
+
+    {% if 'jang' in sentence %}
+        <p>{{ sentence }} 안에 "jang" 있습니다.</p>
+    {% endif %}
+
+    {% if '황대헌' in short_track %}
+        <p>{{ short_track }} 안에 '황대헌' 이 있습니다.</p>
+    {% endif %}
+</body>
+</html>

@@ -1,0 +1,252 @@
+@font-face {
+    font-family: 'Yangjin';
+    src: url('https://cdn.jsdelivr.net/gh/supernovice-lab/font@0.9/yangjin.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Daeojamjil';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil1Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+body {
+    font-family: 'Yangjin';
+    margin: 0;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+}
+
+.logo {
+    display: inline-block;
+    line-height: 70px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+}
+
+.hadeNav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: none;
+}
+
+.hadeNav a {
+    display: block;
+    padding: 15px;
+    color: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.conBanner{
+    width: 100%;
+    height: auto;
+    background-color: #000;
+}
+
+.conBanner .slider-container {
+    width: 100%; /* 전체 배너 영역 너비 */
+    max-width: 1000px; /* 최대 너비 설정 */
+    margin: 0 auto;
+    overflow: hidden; /* 슬라이드 영역 밖의 내용은 숨김 */
+    position: relative; /* 버튼 배치를 위해 필요 */
+}
+
+.conBanner .slide-list {
+    display: flex; /* 항목들을 가로로 나열 */
+    transition: transform 0.5s ease-in-out;
+    /* 슬라이드 항목들의 전체 너비 설정 (JS로 제어할 수도 있음) */
+}
+
+.conBanner .slide-item {
+    min-width: 100%; /* 각 슬라이드 항목은 컨테이너 너비와 동일 */
+    box-sizing: border-box;
+    text-align: center;
+    position: relative;
+   
+}
+
+.conBanner .slide-item div {
+    text-align: right;
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    
+}
+
+.conBanner .slide-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.conSwiper {
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+/* Swiper 컨테이너의 크기 설정 */
+.conSwiper .swiper {
+    width: 800px;
+}
+
+/* ⭐ 핵심: 각 슬라이드의 보이는 너비를 뷰포트 너비(vw) 기준으로 설정 */
+.conSwiper .swiper .swiper-slide {
+    width: 30%; /* 전체 화면 너비의 70%만 차지하게 설정 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.btnBox {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#btnReserve {
+    padding: 10px;
+    border-width: 0px;
+    color: #fff;
+    background-color: #000;
+    border-radius: 15px;
+    cursor: pointer;
+    font-family: 'Daeojamjil';
+    font-weight: 600;
+}
+
+footer {
+    background-color: #000;
+    font-family: none;
+}
+
+footer .container .company {
+    font-weight: bold;
+    color: #fff;
+    font-size: 12px;
+}
+
+footer .container .processingPolicy {
+    font-size: 12px;
+    font-weight: 500;
+    color: white;
+}
+
+footer .container .termsOfUse,
+footer .container .termsOfLocation,
+footer .container .legalNotice,
+footer .container .jobInformation {
+    font-size: 12px;
+    color: #aaa;
+}
+
+footer .container .termsOfUse,
+footer .container .termsOfLocation {
+    margin-right: 10px;
+}
+
+@media (min-width: 768px) {  /* 768이상 */
+    header .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* 큰 화면 전용 설정 */
+    .headerBar {
+        display: none;
+    }
+
+    /* 큰 화면에선 메뉴 보이기 */
+    .hadeNav {
+        display: block !important;
+    }
+
+    footer .container2 {
+        padding: 30px;
+    }
+
+    .swiper {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hadeNav ul {
+        display: flex;
+    }
+
+    footer .container {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 767px) {  /* 767 이하 */
+    .conSwiper .swiper {
+        width: 100%;
+    }
+
+    header {
+        position: static;
+        background-color: #000;
+    }
+
+    .hadeNav ul li {
+        text-align: center;
+    }
+
+    /* 작은 화면 전용 설정 */
+    header .container-small {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+    }
+
+    /* 토글 버튼 스타일 */
+    .headerBar {
+        margin-right: 10px;
+        padding: 0;
+        border: none;
+        outline: none;
+        background: none;
+        font-size: 28px;
+        opacity: 0.5;
+        cursor: pointer;
+        color: white;
+    }
+
+    .headerBar:hover {
+        opacity: 0.3;
+    }
+
+    /* 작은 화면에선 메뉴 감추기 */
+    .hadeNav {
+        display: none;
+    }
+
+}

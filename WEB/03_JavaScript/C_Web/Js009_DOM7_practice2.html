@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>영수증 확인 폼</title>
+
+    <style>
+        #receipt {
+            width: 700px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        table, #receiptOption,
+        th,
+        td {
+            border: 1px solid #aaaaaa;
+            border-collapse: collapse;
+            padding: 0;
+        }
+
+        tr {
+            height: 40px;
+        }
+
+        th {
+            width: 180px;
+            text-align: left;
+            padding: 8px;
+            background-color: rgb(198, 214, 235);
+        }
+
+        #receiptOption {
+            text-align: center;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 10px;
+        }
+
+        .longText {
+            width: 300px;
+            height: 20px;
+            margin: 5px 10px;
+        }
+
+        .shortText {
+            width: 60px;
+            height: 30px;
+            margin: 5px 20px;
+        }
+
+        #btn {
+            font-size: 16px;
+            width: 80px;
+            height: 35px;
+            color: white;
+            background-color: rgb(54, 104, 168);
+            display: block;
+            margin: auto;
+        }
+
+        /* 처음 시작은 구매자명과 결제금액만 보이게 */
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="receipt">
+        <h3>영수증 확인을 위해 아래의 정보를 정확히 입력해 주시기 바랍니다.</h3>
+        <br>
+        <div id="receiptOption">
+            <input type="radio" name="option" value="구매자명+금액" checked>구매자명 + 금액
+            <input type="radio" name="option" value="이메일">이메일
+            <input type="radio" name="option" value="카드번호">카드번호
+        </div>
+        <form class="inner_table" name="frm1" action="https://www.w3schools.com/action_page.php" method="get">
+            <table>
+                <tr>
+                    <th>구매자명</th>
+                    <td><input type="text" class="longText" name="name" value=""></td>
+                </tr>
+                <tr>
+                    <th>결제금액</th>
+                    <td><input type="number" class="longText" name="price" value=""></td>
+                </tr>
+            </table>
+        </form>
+        <form class="inner_table hidden" name="frm2" action="https://www.w3schools.com/action_page.php" method="get">
+            <table>
+                <tr>
+                    <th>이메일</th>
+                    <td><input type="text" class="longText" name="email" value=""></td>
+                </tr>
+            </table>
+        </form>
+        <form class="inner_table hidden" name="frm3" action="https://www.w3schools.com/action_page.php" method="get">
+            <table>
+                <tr>
+                    <th>카드번호</th>
+                    <td>
+                        <input type="number" class="shortText" name="cardNum" value="">-
+                        <input type="number" class="shortText" name="cardNum" value="">-
+                        <input type="number" class="shortText" name="cardNum" value="">-
+                        <input type="number" class="shortText" name="cardNum" value="">
+                    </td>
+                </tr>
+            </table>
+        </form>
+        <br>
+        <input type="submit" id="btn" value="제출">
+    </div>
+</body>
+
+<script>
+    // 위의 HTML 은 수정하지 마세요
+    // 위의 HTML 안에 inline JS 코드 없이 동작할수 있도록 아래에 작성해보세요
+    const radios = document.getElementsByName('option');
+    const submitBtn = document.getElementById('btn');
+
+    radios.forEach(e => {
+        e.addEventListener("change", function () {
+            if (this.checked) {
+
+                switch (this.value) {
+                    case "구매자명+금액":
+                        document.getElementsByName('frm1')[0].classList.remove('hidden');
+                        document.getElementsByName('frm2')[0].classList.add('hidden');
+                        document.getElementsByName('frm3')[0].classList.add('hidden');
+
+                        submitBtn.removeEventListener('click', submitFrm2);
+                        submitBtn.removeEventListener('click', submitFrm3);
+                        submitBtn.addEventListener('click', submitFrm1);
+
+                        break;
+                    case "이메일":
+                        document.getElementsByName('frm1')[0].classList.add('hidden');
+                        document.getElementsByName('frm2')[0].classList.remove('hidden');
+                        document.getElementsByName('frm3')[0].classList.add('hidden');
+
+                        submitBtn.removeEventListener('click', submitFrm1);
+                        submitBtn.removeEventListener('click', submitFrm3);
+                        submitBtn.addEventListener('click', submitFrm2);
+                        break;
+                    case "카드번호":
+                        document.getElementsByName('frm1')[0].classList.add('hidden');
+                        document.getElementsByName('frm2')[0].classList.add('hidden');
+                        document.getElementsByName('frm3')[0].classList.remove('hidden');
+
+                        submitBtn.removeEventListener('click', submitFrm1);
+                        submitBtn.removeEventListener('click', submitFrm2);
+                        submitBtn.addEventListener('click', submitFrm3);
+                        break;
+                }
+            }
+        });
+    });
+
+    // submitBtn.addEventListener('click', submitFrm1);
+
+    function submitFrm1() {
+        const frm = document.forms['frm1'];
+
+        let name = frm.name.value.trim();
+        let price = frm.price.value;
+
+        if (name == '') {
+            alert('구매자명을 입력하세요.');
+            return;
+        }
+
+        if (!parseInt(price) || parseInt(price) < 0) {
+            alert('결제금액을 입력하세요.');
+            return;
+        }
+
+        frm.submit();
+        
+    }
+
+    function submitFrm2() {
+        const frm = document.forms['frm2'];
+
+        const email = frm.email.value.trim();
+        const regex = /^\S+@\S+\.\S+$/;
+
+        if (email == '') {
+            alert('이메일을 입력하세요.');
+            return;
+        }
+
+        if (!regex.test(email)) {
+            alert('이메일형식이 아닙니다.');
+            return;
+        }
+
+        frm.submit();
+    }
+    
+    function submitFrm3() {
+        const frm = document.forms['frm3'];
+
+        const regex = /^\d{4}$/;
+        for (e of frm.cardNum) {
+            if (e.value.trim() == '') {
+                alert('카드번호를 입력하세요.');
+                e.focus();
+                return;
+            }
+
+            if (!regex.test(e.value)) {
+                alert('카드번호를 정확히 입력하세요.')
+                e.focus();
+                return;
+            }
+        }
+
+        frm.submit();
+    }
+
+    window.onload = function() {
+        for(e of radios) {
+            if (e.checked) {
+                switch (e.value) {
+                    case "구매자명+금액":
+                        document.getElementsByName('frm1')[0].classList.remove('hidden');
+                        document.getElementsByName('frm2')[0].classList.add('hidden');
+                        document.getElementsByName('frm3')[0].classList.add('hidden');
+
+                        submitBtn.removeEventListener('click', submitFrm2);
+                        submitBtn.removeEventListener('click', submitFrm3);
+                        submitBtn.addEventListener('click', submitFrm1);
+
+                        break;
+                    case "이메일":
+                        document.getElementsByName('frm1')[0].classList.add('hidden');
+                        document.getElementsByName('frm2')[0].classList.remove('hidden');
+                        document.getElementsByName('frm3')[0].classList.add('hidden');
+
+                        submitBtn.removeEventListener('click', submitFrm1);
+                        submitBtn.removeEventListener('click', submitFrm3);
+                        submitBtn.addEventListener('click', submitFrm2);
+                        break;
+                    case "카드번호":
+                        document.getElementsByName('frm1')[0].classList.add('hidden');
+                        document.getElementsByName('frm2')[0].classList.add('hidden');
+                        document.getElementsByName('frm3')[0].classList.remove('hidden');
+
+                        submitBtn.removeEventListener('click', submitFrm1);
+                        submitBtn.removeEventListener('click', submitFrm2);
+                        submitBtn.addEventListener('click', submitFrm3);
+                        break;
+                }
+            }
+        }
+    }
+
+</script>
+
+</html>

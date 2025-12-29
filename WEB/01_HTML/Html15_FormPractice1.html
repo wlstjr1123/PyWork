@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>Form 만들기 과제</title>
+<style>
+	.infoBox {
+		height: 20px;
+		vertical-align: middle;
+		padding-left: 10px;
+		padding-right: 10px;
+		padding-top: 10px;
+		padding-bottom: 10px;
+	}
+	.info {
+		display: inline-block;
+		width: 150px;
+		padding-left: 10px;
+		vertical-align: middle;
+	}
+
+	.btn {
+		padding: 4px;
+		font-size: 12px;
+		vertical-align: middle;
+	}
+
+
+	.inputText {
+		height: 24px;
+		vertical-align: middle;
+	}
+
+	.select {
+		height: 30px;
+		vertical-align: middle;
+	}
+
+	.inputBtn:hover {
+		border-color: red;
+		color: red;
+
+	}
+</style>
+
+<body>
+	<form>
+		<h3>주문자 정보 입력</h3>
+
+		<hr style="margin: 0px; border: 1px solid black;">
+		<div style="border: 1px solid black; padding: 10px;">
+			<div class="infoBox">
+				<span class="info">주문자정보</span>
+				<span>비회원으로 상품구매 시 반드시 본인인증을 하셔야 합니다.</span>
+				<span><input class="btn" type="button" value="휴대폰 인증"></span>
+				<span><input class="btn" type="button" value="아이핀인증"></span>
+			</div>
+			<div class="infoBox">
+				<span class="info">주소</span>
+				<span><input class="inputText" type="text" disabled></span>
+				<span><input class="btn" type="button" value="주소찾기"></span>
+			</div>
+			<div class="infoBox">
+				<span class="info"></span>
+				<span><input class="inputText" style="width: 500px;" type="text" disabled></span>
+			</div>
+			<div class="infoBox">
+				<span class="info"></span>
+				<span><input class="inputText" style="width: 500px;" type="text"></span>
+			</div>
+			<div class="infoBox">
+				<span class="info">휴대전화</span>
+				<span>
+					<select class="select" name="num">
+						<option value="010">010</option>
+						<option value="016">016</option>
+					</select>
+				</span>
+				<span> - </span>
+				<span><input class="inputText" style="width: 80px;"type="text"></span>
+				<span> - </span>
+				<span><input class="inputText" style="width: 80px;" type="text"></span>
+				<span><input type="checkbox" checked>SMS수신동의</span>
+			</div>
+			<div class="infoBox">
+				<span class="info">이메일</span>
+				<span><input class="inputText" type="text"></span>
+				<span>@</span>
+				<span><input class="inputText" type="text"></span>
+				<span>
+					<select class="select" name="email">
+						<option value="직접입력" selected>직접입력</option>
+						<option value="naver.com">naver.com</option>
+						<option value="daum.com">daum.com</option>
+					</select>
+				</span>
+			</div>
+		</div>
+		<p style="font-size: 10px;">*SK플래닛(주)는 통신판매중개자로서 통신판매의 당사자가 아니며, 개별판매자가 등록한 상품정보 및 거래에 대해 SK플래닛(주)는 일체의 책임을 지지 않습니다<div class=""></div></p>
+	
+		<h3>배송지 정보 입력</h3>
+
+		<hr style="margin: 0px; border: 1px solid black;">
+		<div style="border: 1px solid black; padding: 10px;">
+			<div class="infoBox">
+				<span class="info">배송지선택</span>
+				<span>비회원으로 상품구매 시 반드시 본인인증을 하셔야 합니다.</span>
+				<span><input class="btn" type="button" value="휴대폰 인증"></span>
+				<span><input class="btn" type="button" value="아이핀인증"></span>
+			</div>
+			<div class="infoBox">
+				<span class="info">받으시는분</span>
+				<span><input class="inputText" type="text"></span>
+			</div>
+			<div class="infoBox">
+				<span class="info">주소</span>
+				<span><input class="inputText" type="text" disabled></span>
+				<span><input class="btn" type="button" value="주소찾기"></span>
+				<span><input type="checkbox" checked>배송지목록에 추가</span>
+			</div>
+			<div class="infoBox">
+				<span class="info"></span>
+				<span><input class="inputText" style="width: 500px;" type="text" disabled></span>
+			</div>
+			<div class="infoBox">
+				<span class="info"></span>
+				<span><input class="inputText" style="width: 500px;" type="text"></span>
+			</div>
+			<div class="infoBox">
+				<span class="info">휴대전화</span>
+				<span>
+					<select class="select" name="num">
+						<option value="010">010</option>
+						<option value="016">016</option>
+					</select>
+				</span>
+				<span> - </span>
+				<span><input class="inputText" style="width: 80px;" type="text"></span>
+				<span> - </span>
+				<span><input class="inputText" style="width: 80px;" type="text"></span>
+				<span><input type="checkbox" checked>안심번호 사용(무료)</span>
+				<span> <input type="checkbox">집전화 추가 입력</span>
+			</div>
+			<div class="infoBox">
+				<span class="info">배송지요구사항</span>
+				<span><input class="inputText" style="width: 500px;" type="text"></span>
+				<span>(0자/50자)</span>
+			</div>
+		</div>
+
+		<h3>결제 정보 입력</h3>
+
+		<hr style="margin: 0px; border: 1px solid black;">
+		<div style="border: 1px solid black; padding: 10px;">
+			<div class="infoBox">
+				<span class="info">신용카드</span>
+				<span><input type="radio" name="payment" value="신용일반" checked>신용카드(일반)</span>
+				<span><input type="radio" name="payment" value="신용법인">신용카드(법인)</span>
+				<span><input type="radio" name="payment" value="해외">해외발급카드</span>
+			</div>
+			<div class="infoBox">
+				<span class="info">현금결제</span>
+				<span><input type="radio" name="payment" value="무통장">무통장입금</span>
+				<span><input type="radio" name="payment" value="실시간">실시간계좌이체</span>
+			</div>
+			<div class="infoBox">
+				<span class="info">카드선택</span>
+				<span>
+					<select class="select" name="card">
+						<option value="select" selected>선택하세요</option>
+						<option value="신한">신한</option>
+						<option value="농협">농협</option>
+					</select>
+				</span>
+			</div>
+			<div class="infoBox">
+				<span class="info">할부방식</span>
+				<span>
+					<select class="select" name="pay">
+						<option value="일시불" selected>일시불</option>
+						<option value="할부">할부</option>
+					</select>
+				</span>
+			</div>
+			<div class="infoBox">
+				<span class="info">결제안내</span>
+				<span><input class="inputBtn" type="button" value="긴급결제안내"></span>
+				<span><input class="inputBtn" type="button" value="공인인증안내"></span>
+				<span><input class="inputBtn" type="button" value="안전결제안내"></span>
+				<span><input class="inputBtn" type="button" value="안심클릭안내"></span>
+				<span><input class="inputBtn" type="button" value="해외발급카드안내"></span>
+			</div>
+		</div>
+	</form>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

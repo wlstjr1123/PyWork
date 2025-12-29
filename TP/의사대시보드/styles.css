@@ -1,0 +1,309 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.dashboard-container {
+    display: grid;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    /* 레이아웃 정의 */
+    grid-template-columns: 2fr 1fr; /* 왼쪽 큰 영역, 오른쪽 작은 영역 */
+    grid-template-areas:
+        "profile profile"
+        "main utility"
+        "charts charts";
+}
+
+/* ---------------------------------- */
+/* 공통 스타일 */
+/* ---------------------------------- */
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+    font-size: 1.8em;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+}
+
+h2 {
+    font-size: 1.2em;
+    font-weight: 500;
+    margin: 0 0 15px 0;
+    color: #555;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* ---------------------------------- */
+/* 1. 의사 프로필 */
+/* ---------------------------------- */
+.profile-card {
+    grid-area: profile;
+    display: flex;
+    align-items: center;
+    background-color: #eef2f7; /* 배경색 변경 */
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.profile-image-placeholder {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #a8b9d3;
+    margin-right: 15px;
+    /* 작은 아이콘 표시 (이미지 대체) */
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 70%;
+}
+
+.profile-info p {
+    color: #666;
+    margin: 0;
+}
+
+/* ---------------------------------- */
+/* 2. 스케줄 및 환자 리스트 (묶음) */
+/* ---------------------------------- */
+.schedule-patient-group {
+    grid-area: main;
+    display: flex;
+    gap: 20px;
+}
+
+.calendar-card {
+    flex: 1;
+    min-width: 250px;
+}
+
+.patient-list-card {
+    flex: 1.5;
+    min-width: 300px;
+}
+
+/* 달력 스타일 */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.calendar-grid > div {
+    padding: 8px 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.calendar-grid > div:nth-child(-n+7) { /* 요일 헤더 */
+    font-weight: 500;
+    color: #888;
+    padding-bottom: 10px;
+}
+
+.calendar-grid .has-schedule {
+    background-color: #e6f7ff;
+    color: #007bff;
+    font-weight: 500;
+}
+
+.calendar-grid .today {
+    border: 2px solid #007bff;
+    background-color: #fff;
+    color: #007bff;
+    line-height: 18px; /* 보더 추가로 인한 높이 보정 */
+}
+
+/* 환자 리스트 스타일 */
+.patient-list-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.patient-list-card li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.patient-list-card li:last-child {
+    border-bottom: none;
+}
+
+.patient-name {
+    font-weight: 500;
+    font-size: 1.1em;
+}
+
+.patient-detail {
+    color: #777;
+    font-size: 0.9em;
+}
+
+.add-button {
+    background-color: #28a745;
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 20px;
+    font-size: 1.1em;
+    cursor: pointer;
+}
+
+
+/* ---------------------------------- */
+/* 3. 메모 패드 및 검색 */
+/* ---------------------------------- */
+.utility-widgets {
+    grid-area: utility;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.memo-pad {
+    flex: 1;
+    min-height: 150px;
+}
+
+.memo-pad p {
+    color: #555;
+    line-height: 1.5;
+}
+
+.search-box {
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    font-size: 1.0em;
+    color: #555;
+}
+
+.search-box button {
+    background: none;
+    border: none;
+    font-size: 1.2em;
+    cursor: pointer;
+    color: #888;
+}
+
+/* ---------------------------------- */
+/* 4. 통계 그래프 2개 */
+/* ---------------------------------- */
+.charts-section {
+    grid-area: charts;
+    display: flex;
+    gap: 20px;
+}
+
+.chart-card {
+    flex: 1;
+}
+
+/* 막대 그래프 (Monthly Patient Consultations) 스타일 */
+.monthly-consults .chart-area {
+    display: flex;
+    height: 200px;
+}
+
+.monthly-consults .y-axis {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    text-align: right;
+    width: 30px;
+    font-size: 0.8em;
+    color: #888;
+    padding-right: 5px;
+}
+
+.monthly-consults .bar-chart {
+    flex-grow: 1;
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+    padding-left: 10px;
+    border-left: 1px solid #eee;
+    position: relative;
+}
+
+.bar-chart div {
+    width: 30px;
+    background-color: #007bff;
+    border-radius: 4px 4px 0 0;
+    display: flex;
+    flex-direction: column-reverse;
+    font-size: 0.8em;
+    color: #555;
+    text-align: center;
+}
+
+/* 파이 차트 (Disease Distribution) 스타일 */
+.disease-distribution .pie-chart-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 200px;
+}
+
+.pie-chart {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    /* CSS conic-gradient를 사용하여 파이 차트 표현 */
+    background: conic-gradient(
+        #007bff 0% 35%, /* Heart Failure (35%) */
+        #28a745 35% 55%, /* Diabetes (20%) */
+        #ccc 55% 100% /* Others (45%) */
+    );
+    margin-right: 20px;
+}
+
+.legend ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.legend li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.color-box {
+    width: 10px;
+    height: 10px;
+    margin-right: 8px;
+    border-radius: 2px;
+}
+
+.color-box.blue { background-color: #007bff; }
+.color-box.green { background-color: #28a745; }
+.color-box.gray { background-color: #ccc; }

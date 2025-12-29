@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}세션 삭제{% endblock %}
+
+{% block content %}
+    <script>
+        alert("{{ session_name }} 세션 삭제")
+        location.href = '/session_list/';
+    </script>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}쿠키 삭제{% endblock %}
+
+{% block content %}
+    <script>
+        alert("{{ cookie_name }} 쿠키 삭제")
+        location.href = '/cookie_list/';
+    </script>
+{% endblock %}

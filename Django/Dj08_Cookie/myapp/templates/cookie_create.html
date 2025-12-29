@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}쿠키 생성{% endblock %}
+
+{% block content %}
+    <script>
+        alert("{{ cookie_name }} - {{ cookie_vlaue }} 쿠키 생성")
+        location.href = '/cookie_list/';
+    </script>
+{% endblock %}

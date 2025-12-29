@@ -1,0 +1,559 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 2000,
+    "height": 2000,
+    "scrollTop": -340.3208,
+    "scrollLeft": -747,
+    "zoomLevel": 0.76,
+    "show": 511,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "cgO7t6oJcRsJE283kh4kS",
+      "mIH2mjsamOV6NzhAWHSjd",
+      "5EnNeIsp7UiP-yKTOWJr1",
+      "q9an3ukwdoJWDlBBKxI04"
+    ],
+    "relationshipIds": [
+      "uPtURSWmpkKb92rUAoUHl",
+      "N_TqTm-CI2YEU7gt3yoWb",
+      "9hhpRiqT_Bv1iRC43-a9f",
+      "b69RjyPWIY51E_yBlzGQ2"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "cgO7t6oJcRsJE283kh4kS": {
+        "id": "cgO7t6oJcRsJE283kh4kS",
+        "name": "professor",
+        "comment": "교수님",
+        "columnIds": [
+          "Bt7fBSqZTb3cc6_INAXna",
+          "Zw7-qqM52aqD6YgQXgq1f"
+        ],
+        "seqColumnIds": [
+          "URI1Ym-fWNx0ublNsWrY0",
+          "Bt7fBSqZTb3cc6_INAXna",
+          "u0_vHsqFcJuSHV3t4ARx5",
+          "KaYpfc9QQac3sm1Vk_yDE",
+          "bUwA_VNFFl-QmAw8EDsiC",
+          "Zw7-qqM52aqD6YgQXgq1f"
+        ],
+        "ui": {
+          "x": 101,
+          "y": 189,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1758594800674,
+          "createAt": 1758594003928
+        }
+      },
+      "mIH2mjsamOV6NzhAWHSjd": {
+        "id": "mIH2mjsamOV6NzhAWHSjd",
+        "name": "student",
+        "comment": "학생",
+        "columnIds": [
+          "KwsRt9Um2WuQNeTBzs4a6",
+          "bhJdzze9qc_JGGLz7megq",
+          "1obgydSPAiIKmx38A1jkV"
+        ],
+        "seqColumnIds": [
+          "KwsRt9Um2WuQNeTBzs4a6",
+          "bhJdzze9qc_JGGLz7megq",
+          "1obgydSPAiIKmx38A1jkV"
+        ],
+        "ui": {
+          "x": 695,
+          "y": 180,
+          "zIndex": 59,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1758594793562,
+          "createAt": 1758594557332
+        }
+      },
+      "5EnNeIsp7UiP-yKTOWJr1": {
+        "id": "5EnNeIsp7UiP-yKTOWJr1",
+        "name": "subject",
+        "comment": "과목",
+        "columnIds": [
+          "x8UlHgwnH_l-I2WGGNKKL",
+          "N8-DT4OjEm8_-xO0frJLk",
+          "garS3WPMp4xeCmguIgay7"
+        ],
+        "seqColumnIds": [
+          "x8UlHgwnH_l-I2WGGNKKL",
+          "N8-DT4OjEm8_-xO0frJLk",
+          "garS3WPMp4xeCmguIgay7"
+        ],
+        "ui": {
+          "x": 747.3685,
+          "y": 502.3683,
+          "zIndex": 89,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1758595296260,
+          "createAt": 1758594896219
+        }
+      },
+      "q9an3ukwdoJWDlBBKxI04": {
+        "id": "q9an3ukwdoJWDlBBKxI04",
+        "name": "register",
+        "comment": "수강",
+        "columnIds": [
+          "qliYNpmaKubWWz395tgmX",
+          "GpYNblQWuDiCqPV7hijUQ"
+        ],
+        "seqColumnIds": [
+          "qliYNpmaKubWWz395tgmX",
+          "GpYNblQWuDiCqPV7hijUQ"
+        ],
+        "ui": {
+          "x": 1313.9174,
+          "y": 354.3695,
+          "zIndex": 114,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1758595110071,
+          "createAt": 1758595046906
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "URI1Ym-fWNx0ublNsWrY0": {
+        "id": "URI1Ym-fWNx0ublNsWrY0",
+        "tableId": "cgO7t6oJcRsJE283kh4kS",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758594018134,
+          "createAt": 1758594018134
+        }
+      },
+      "Bt7fBSqZTb3cc6_INAXna": {
+        "id": "Bt7fBSqZTb3cc6_INAXna",
+        "tableId": "cgO7t6oJcRsJE283kh4kS",
+        "name": "profno",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758594256684,
+          "createAt": 1758594078597
+        }
+      },
+      "u0_vHsqFcJuSHV3t4ARx5": {
+        "id": "u0_vHsqFcJuSHV3t4ARx5",
+        "tableId": "cgO7t6oJcRsJE283kh4kS",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758594095205,
+          "createAt": 1758594095205
+        }
+      },
+      "KaYpfc9QQac3sm1Vk_yDE": {
+        "id": "KaYpfc9QQac3sm1Vk_yDE",
+        "tableId": "cgO7t6oJcRsJE283kh4kS",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758594095648,
+          "createAt": 1758594095648
+        }
+      },
+      "bUwA_VNFFl-QmAw8EDsiC": {
+        "id": "bUwA_VNFFl-QmAw8EDsiC",
+        "tableId": "cgO7t6oJcRsJE283kh4kS",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758594095895,
+          "createAt": 1758594095895
+        }
+      },
+      "Zw7-qqM52aqD6YgQXgq1f": {
+        "id": "Zw7-qqM52aqD6YgQXgq1f",
+        "tableId": "cgO7t6oJcRsJE283kh4kS",
+        "name": "name",
+        "comment": "",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758594301932,
+          "createAt": 1758594266486
+        }
+      },
+      "KwsRt9Um2WuQNeTBzs4a6": {
+        "id": "KwsRt9Um2WuQNeTBzs4a6",
+        "tableId": "mIH2mjsamOV6NzhAWHSjd",
+        "name": "studno",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758594594751,
+          "createAt": 1758594573132
+        }
+      },
+      "bhJdzze9qc_JGGLz7megq": {
+        "id": "bhJdzze9qc_JGGLz7megq",
+        "tableId": "mIH2mjsamOV6NzhAWHSjd",
+        "name": "name",
+        "comment": "학생이름",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758594658812,
+          "createAt": 1758594573364
+        }
+      },
+      "1obgydSPAiIKmx38A1jkV": {
+        "id": "1obgydSPAiIKmx38A1jkV",
+        "tableId": "mIH2mjsamOV6NzhAWHSjd",
+        "name": "profno",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758595425409,
+          "createAt": 1758594793562
+        }
+      },
+      "x8UlHgwnH_l-I2WGGNKKL": {
+        "id": "x8UlHgwnH_l-I2WGGNKKL",
+        "tableId": "5EnNeIsp7UiP-yKTOWJr1",
+        "name": "subno",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758594933394,
+          "createAt": 1758594904069
+        }
+      },
+      "N8-DT4OjEm8_-xO0frJLk": {
+        "id": "N8-DT4OjEm8_-xO0frJLk",
+        "tableId": "5EnNeIsp7UiP-yKTOWJr1",
+        "name": "name",
+        "comment": "과목명",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758594970660,
+          "createAt": 1758594952259
+        }
+      },
+      "qliYNpmaKubWWz395tgmX": {
+        "id": "qliYNpmaKubWWz395tgmX",
+        "tableId": "q9an3ukwdoJWDlBBKxI04",
+        "name": "studno",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758595147362,
+          "createAt": 1758595089208
+        }
+      },
+      "GpYNblQWuDiCqPV7hijUQ": {
+        "id": "GpYNblQWuDiCqPV7hijUQ",
+        "tableId": "q9an3ukwdoJWDlBBKxI04",
+        "name": "subno",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 3,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758595149249,
+          "createAt": 1758595110071
+        }
+      },
+      "garS3WPMp4xeCmguIgay7": {
+        "id": "garS3WPMp4xeCmguIgay7",
+        "tableId": "5EnNeIsp7UiP-yKTOWJr1",
+        "name": "profno",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758595277893,
+          "createAt": 1758595277893
+        }
+      }
+    },
+    "relationshipEntities": {
+      "uPtURSWmpkKb92rUAoUHl": {
+        "id": "uPtURSWmpkKb92rUAoUHl",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "cgO7t6oJcRsJE283kh4kS",
+          "columnIds": [
+            "Bt7fBSqZTb3cc6_INAXna"
+          ],
+          "x": 534,
+          "y": 215,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "mIH2mjsamOV6NzhAWHSjd",
+          "columnIds": [
+            "1obgydSPAiIKmx38A1jkV"
+          ],
+          "x": 695,
+          "y": 244,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1758594793563,
+          "createAt": 1758594793563
+        }
+      },
+      "N_TqTm-CI2YEU7gt3yoWb": {
+        "id": "N_TqTm-CI2YEU7gt3yoWb",
+        "identification": true,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "mIH2mjsamOV6NzhAWHSjd",
+          "columnIds": [
+            "KwsRt9Um2WuQNeTBzs4a6"
+          ],
+          "x": 1128,
+          "y": 244,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "q9an3ukwdoJWDlBBKxI04",
+          "columnIds": [
+            "qliYNpmaKubWWz395tgmX"
+          ],
+          "x": 1313.9174,
+          "y": 380.3695,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1758595089208,
+          "createAt": 1758595089208
+        }
+      },
+      "9hhpRiqT_Bv1iRC43-a9f": {
+        "id": "9hhpRiqT_Bv1iRC43-a9f",
+        "identification": true,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "5EnNeIsp7UiP-yKTOWJr1",
+          "columnIds": [
+            "x8UlHgwnH_l-I2WGGNKKL"
+          ],
+          "x": 1180.3685,
+          "y": 566.3683,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "q9an3ukwdoJWDlBBKxI04",
+          "columnIds": [
+            "GpYNblQWuDiCqPV7hijUQ"
+          ],
+          "x": 1313.9174,
+          "y": 432.3695,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1758595110071,
+          "createAt": 1758595110071
+        }
+      },
+      "b69RjyPWIY51E_yBlzGQ2": {
+        "id": "b69RjyPWIY51E_yBlzGQ2",
+        "identification": false,
+        "relationshipType": 8,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "cgO7t6oJcRsJE283kh4kS",
+          "columnIds": [
+            "Bt7fBSqZTb3cc6_INAXna"
+          ],
+          "x": 534,
+          "y": 267,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "5EnNeIsp7UiP-yKTOWJr1",
+          "columnIds": [
+            "garS3WPMp4xeCmguIgay7"
+          ],
+          "x": 747.3685,
+          "y": 566.3683,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1758595277894,
+          "createAt": 1758595277894
+        }
+      }
+    },
+    "indexEntities": {},
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}

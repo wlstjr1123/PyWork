@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>jQuery + AJAX</title>
+<style>
+table,th,td {
+  border : 1px solid black;
+  border-collapse: collapse;
+}
+th,td {
+  padding: 5px;
+}
+
+#frame1 {
+	width: 100%;
+	height: 200px;
+}
+
+</style>
+</head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+<script>
+// $(selector).serialize()
+//   ↑
+//   form 의 value 들을 모아서 URL에 사용 가능한 query string 을 만듬
+//   이를 사용하여 AJAX request 가능.
+
+//  ※ 아래 예제는 CORS 문제로 크롬에선 실행 안됨
+
+var url = "https://httpbin.org";
+
+$(document).ready(function(){
+  $("#btn01").click(function(){
+    $("#result").val($("form#frm1").serialize());
+  });
+  
+  $("#btn02").click(function(){
+	// TODO	  
+  });
+  
+  $("#btn03").click(function(){
+    let firstName = $('input[name=FirstName]').val().trim();
+    let lasttName = $('input[name=LastName]').val().trim();
+
+    const reqUrl = url + "/post";
+
+    $.ajax({
+      url: reqUrl,
+      type: 'POST',
+      cache: false,
+      // data: {
+      //   FirstName: firstName,
+      //   LasttName: lasttName,
+      // },
+
+      // data: `firstName=${firstName}&LastName=${lasttName}`,
+      data: $("form#frm1").serialize(),
+
+      headers: {
+        name1: 'aaa',
+        name2: 'bbb',
+      },
+      success: function(data, status) {
+        if (status == 'success') {
+          $("#result").val(JSON.stringify(data));
+        }
+      }
+    });
+  });
+});
+</script>
+<body>
+<h2>serialize()</h2>
+
+<form id="frm1" action="">
+  First name: <input type="text" name="FirstName" value="Mickey"><br>
+  Last name: <input type="text" name="LastName" value="Mouse"><br>
+</form>
+
+<button id="btn01">01.Serialize form values</button>
+<button id="btn02">02.get</button>
+<button id="btn03">03.post</button>
+
+<textarea id="result" rows="20" cols="60"></textarea>
+<hr>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

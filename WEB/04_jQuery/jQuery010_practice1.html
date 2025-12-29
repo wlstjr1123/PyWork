@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>jQuery DOM연습</title>
+<style>
+	table {width: 500px;}
+	table, th, td{
+		border: 1px solid black;
+		border-collapse: collapse;
+		padding: 5px;
+		font-size: 1.2em;
+	}
+	th {width: 50%;}
+	th, td {
+		padding: 10px;
+	}
+	td{
+		background-color: orange;
+	}
+	
+	span, input{
+		display: inline-block; 
+		width: 100%;
+		font-size: 1.2em;
+		padding: 2px;
+		margin: 0;
+	}
+	
+	#table1 input {
+		border: none;
+	}
+	</style>
+</head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+<script>
+//Js009_DOM5_practice1.html의 동작을 jQuery 로 작성해보세요.
+
+$(document).ready(function(){
+	$('#table1').find('input').hide();
+
+	$('#table1').find('span').click(function() {
+		const $input = $(this).next();
+		$(this).hide();
+
+		$input.show();
+		$input.val($(this).text());
+		$input.focus();
+		$input.select();
+	});
+
+	// $('#table1').find('input').blur(function() {
+	// 	const $span = $(this).prev();
+	// 	$(this).hide();
+
+	// 	$span.show();
+	// 	$span.text($(this).val());
+	// });
+
+	// $('#table1').find('input').keyup(function(event) {
+	// 	if (event.keyCode == 13) {
+	// 		const $span = $(this).prev();
+	// 		$(this).hide();
+
+	// 		$span.show();
+	// 		$span.text($(this).val());
+	// 	}
+	// });
+
+	$('#table1').find('input').on('blur keyup', function(event) {
+		if (event.type == 'blur' || (event.type == 'keyup' && event.keyCode == 13)) {
+			const $span = $(this).prev();
+			$(this).hide();
+
+			$span.show();
+			$span.text($(this).val());
+		}
+	});
+})
+
+</script>
+
+<body>
+	<table id="table1">
+		<tr>
+			<th>이름</th>
+			<th>아이디</th>
+		</tr>
+		<tr>
+			<td>
+				<span>홍길동</span>
+				<input type="text">
+			</td>
+			<td>
+				<span>Mr.Hong</span>
+				<input type="text">
+			</td>
+		</tr>
+	</table>	
+</div>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang='ko'>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap" rel="stylesheet">
+
+<script src="https://use.fontawesome.com/926fe18a63.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+<script src="script.js" defer></script>
+
+<title>Insert title here</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+
+            <div class="container-small"> <!-- 작은 화면의 배치를 위한 컨테이너-->
+                <a href="./index.html" class="logo"><img src="./img/logo_white2.png" alt="logo" width="100"></a>
+
+                <!-- 메뉴 토글 버튼 -->
+                <button type="button" class="headerBar" id="headerBar">
+                    <span class="fa fa-bars" title="MENU"></span>
+                </button>
+            </div>
+
+            <nav class="hadeNav" id="hadeNav">
+                <ul>
+                    <li><a href="./index.html">HOME</a></li>
+                    <li><a href="./reserve_confirm.html">예매확인</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="conBanner">
+        <div class="slider-container">
+            <div class="slide-list" id="slideBanner">
+                <!-- <div class="slide-item">
+                    <img src="./img/test.png" alt="배너 1">
+                </div>
+                <div class="slide-item">
+                    <img src="./img/test.png" alt="배너 2">
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <section class="conSwiper">
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper" id="slideNowPlaying">
+                <!-- Slides -->
+                <!-- <div class="swiper-slide">Slide 21</div>
+                <div class="swiper-slide">Slide 2</div>
+                <div class="swiper-slide">Slide 3</div> -->
+             </div>
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+        <div class="btnBox"><input id="btnReserve" type="button" value="예매하기"/></div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="container2">
+                <div class="company">Mobie Tickets(주)</div>
+                <div><a href="#" class="termsOfUse">이용약관</span><a href="#" class="processingPolicy">개인정보처리방침</a></div>
+                <div><a href="#" class="termsOfLocation">위치기반서비스이용약관</a><a href="#" class='legalNotice'>법적고지</a></div>
+                <div><a href="#" class="jobInformation">채용정보</a></div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

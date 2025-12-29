@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>JSON 데이터 다루기</title>
+<style>
+table, td, th{
+	border: 1px solid black;
+	border-collapse: collapse;
+}
+table{
+	width: 100%;
+}
+</style>
+</head>
+
+<script src="JS/Js006_Data.js"></script>
+
+<body>
+
+<script>
+
+	window.onload = function() {
+		document.write(`${x['items'].length}개의 매물이 있습니다.`);
+		document.write('<table>');
+		document.write('<thead>');
+		document.write('<tr>');
+		document.write('<th>No</th><th>타이틀</th><th>월세</th><th>보증금</th>')
+		document.write('</tr>');
+		document.write('<tbody>');
+		for (let [idx, d] of x['items'].entries()) {
+			document.write('<tr>')
+			document.write(`
+				<td>${idx + 1}</td>
+				<td>${d['item']['title']}</td>
+				<td>${d['item']['rent']}</td>
+				<td>${d['item']['deposit']}</td> 
+			`)
+			document.write('</tr>')
+		}
+		document.write('</tbody>');
+		document.write('</thead>');
+		document.write('</table>');
+	}
+
+</script>
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block title %}쿠키 목록{% endblock %}
+
+{% block content %}
+    <h1>{{ title }}</h1>
+    <h3>{{ summary }}</h3>
+    <hr>
+
+    <h4>session</h4>
+    <ol>
+        {% for name, value in session.items %}
+            <li>{{ name }} - {{ value }}</li>
+        {% endfor %}
+    </ol>
+
+    <!-- ▼ cookie 에 session id 값이 생성되는 것을 관찰해보자 -->
+    <h4>Cookies</h4>
+    <ol>
+        {% for name, value in cookies.items %}
+            <li>{{ name }} - {{ value }}</li>
+        {% endfor %}
+    </ol>
+
+    <hr>
+    
+    <br>
+    <form action="/session_create/" method="get">
+    <input type="submit" value="세션 id 생성&갱신">
+    </form>
+
+
+    <br>
+    <form action="/session_delete/" method="get">
+    <input type="submit" value="세션 id 삭제">
+    </form>
+{% endblock %}

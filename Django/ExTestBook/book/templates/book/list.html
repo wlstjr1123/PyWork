@@ -1,0 +1,49 @@
+{% extends "book/base.html" %}
+{% load static %}
+{% block title %}목록{% endblock %}
+
+{% block script1 %}
+    <script src="https://kit.fontawesome.com/51772bd9bd.js" crossorigin="anonymous"></script>
+{% endblock %}
+
+{% block script2 %}
+{% endblock %}
+
+{% block contents %}
+        <h2>목록</h2>
+        <hr>
+        <!-- 목록 -->
+        <table class="table table-hover">
+            <thead class="table-success">
+                <tr>
+                    <th>고유번호</th>
+                    <th>제목</th>
+                    <th>가격</th>
+                    <th>조회수</th>
+                    <th>등록일</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for book in list %}
+                <tr>
+                    <td>{{ book.id }}</td>
+                    <td><a href="{% url 'book_detail' book.id %}">{{ book.title }}</a> </td>
+                    <td>{{ book.price }}</td>
+                    <td>{{ book.viewcnt }}</td>
+                    <td>{{ book.regdate|date:"Y-m-d H:i:s"}}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <!-- 목록 -->
+       
+        <div class="row">
+            <div class="col-12">
+                <a class="btn btn-outline-dark" href="{% url 'book_regist' %}">작성</a>
+            </div>
+        </div>
+
+
+
+
+{% endblock %}

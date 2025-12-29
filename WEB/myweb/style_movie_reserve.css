@@ -1,0 +1,468 @@
+@font-face {
+    font-family: 'Yangjin';
+    src: url('https://cdn.jsdelivr.net/gh/supernovice-lab/font@0.9/yangjin.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Daeojamjil';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil1Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    width: 100%;
+    background-color: black;
+}
+
+.logo {
+    display: inline-block;
+    line-height: 70px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+}
+
+.hadeNav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: none;
+}
+
+.hadeNav a {
+    display: block;
+    padding: 15px;
+    color: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.movieInfo {
+    width: 100%;
+}
+
+footer {
+    background-color: #000;
+}
+
+footer .container .company {
+    font-weight: bold;
+    color: #fff;
+    font-size: 12px;
+}
+
+footer .container .processingPolicy {
+    font-size: 12px;
+    font-weight: 500;
+    color: white;
+}
+
+footer .container .termsOfUse,
+footer .container .termsOfLocation,
+footer .container .legalNotice,
+footer .container .jobInformation {
+    font-size: 12px;
+    color: #aaa;
+}
+
+footer .container .termsOfUse,
+footer .container .termsOfLocation {
+    margin-right: 10px;
+}
+
+.movieInfo .moviePosterBox {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.imgPoster {
+    width: 200px;
+    height: 300px;
+}
+
+.movieInfo .contentBox {
+    padding-top: 20px;
+}
+
+.contentBox .title {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.contentBox .genres,
+.contentBox .certification,
+.contentBox .release {
+    font-size: 12px;
+}
+
+.contentBox > div {
+    margin-top: 5px;
+}
+
+.star-ratings {
+  color: #aaa9a9; 
+  position: relative;
+  unicode-bidi: bidi-override;
+  width: max-content;
+  -webkit-text-fill-color: transparent; /* Will override color (regardless of order) */
+  -webkit-text-stroke-width: 1.3px;
+  -webkit-text-stroke-color: #2b2a29;
+}
+ 
+.star-ratings-fill {
+  color: #fff58c;
+  padding: 0;
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  -webkit-text-fill-color: gold;
+}
+ 
+.star-ratings-base {
+  z-index: 0;
+  padding: 0;
+}
+
+.ratingNum {
+    -webkit-text-stroke-width: 0; 
+    -webkit-text-fill-color: black;
+    margin-left: 10px;
+}
+
+.ratingBox {
+    display: flex;
+}
+
+.text-wrapper {
+    display: flex;
+    width: 100%;
+    gap:5px;
+}
+
+.content {
+    font-size: 13px;
+    max-height: 3em;  /* 1.5 * 2 = 3em (두 줄 높이) */
+    overflow: hidden;
+    margin: 0;
+    width: 75%;
+	text-overflow: ellipsis;
+    /* transition: max-height 0.3s ease-out; 부드러운 전환 효과 */
+}
+
+
+/* 텍스트가 확장되었을 때의 스타일 */
+.content.expanded {
+    display: block;
+    max-height: none !important; /* 높이 제한 해제 */
+}
+
+.toggle-btn {
+    /* 버튼 기본 스타일 */
+    display: flex;
+    font-size: 13px;
+    width: 60px;
+    flex-direction: column; 
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: #007bff;
+}
+
+.movieInfo .container2 {
+    /* position: relative; */
+    width: 100%;
+    /* height: 216px; */
+    overflow: hidden;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.container2 .actorBox {
+    display: grid;
+    overflow: hidden;
+    grid-template-columns: auto auto auto auto;
+    height: 100%;
+}
+
+.card {
+    margin: 10px 20px;
+}
+
+.container2 .btnActorMore {
+    width: 100%;
+
+    margin-top: 10px;
+}
+
+.reserveInfo .reserveDate {
+    display: flex;
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0), rgba(0,0,0,0), rgba(0,0,0,0.3));
+    gap: 45px;
+    flex-wrap : wrap
+}
+
+.reserveInfo .reserveTime {
+    display: flex;
+    flex-wrap : wrap
+}
+
+.reserveInfo .reserveSeat {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.reserveInfo .reserveNonMemberInfo {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.reserveNonMemberInfo .inputBox {
+    text-align: right;
+    flex: 1;
+}
+
+.reserveNonMemberInfo .btnReserveBox {
+    align-content: center;
+    text-align: center;
+    flex: 1;
+    margin-right: 80px;
+}
+
+.btnReserveBox .btnReserve {
+    color: white;
+    background-color: palevioletred;
+    cursor: pointer;
+    font-size: 25px;
+    border: none;
+    border-radius: 25px;
+    padding: 15px;
+    font-family: 'Daeojamjil';
+}
+
+.seatGubun2 {
+    margin-left: 60px;
+}
+
+.inputPhon,
+.inputName,
+.inputPassword {
+    width: 30%;
+    margin: 5px;
+}
+
+.dateBox-release {
+    cursor: pointer;
+    padding: 10px;
+
+}
+
+.dateBox-release .day,
+.dateBox-release .date {
+    color: black;
+    font-weight: bold;
+}
+
+.dateBox-closing .day,
+.dateBox-closing .date {
+    color: black;
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+    text-decoration-color: red;
+}
+
+.reserveDate .sat div {
+    color: #007bff;
+}
+
+.reserveDate .sun div {
+    color: crimson
+}
+
+.dateBox-closing {
+    padding: 10px;
+    
+}
+
+.reserveDate .select {
+    background-color: black;
+    border-radius: 25px;
+}
+
+.reserveDate .select div {
+    color: white;
+}
+
+.timeBox {
+    cursor: pointer;
+}
+
+.reserveTime .select {
+    border-color: blueviolet !important; 
+    border-width: 2px;
+}
+
+.reserveSeat .select {
+    background-color: blueviolet;
+}
+
+.seat {
+    outline: 1px solid black;
+    width: 20px;
+    height: 20px;
+    margin: 5px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.reserveSeat .already {
+    background-color: #000;
+    cursor: auto;
+}
+
+@media (min-width: 768px) {  /* 768이상 */
+    header .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* 큰 화면 전용 설정 */
+    .headerBar {
+        display: none;
+    }
+
+    /* 큰 화면에선 메뉴 보이기 */
+    .hadeNav {
+        display: block !important;
+    }
+
+    .movieInfo .container {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+        display: flex;
+        gap: 20px;
+    }
+
+    footer .container {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    footer .container2 {
+        padding: 30px;
+    }
+
+    .hadeNav ul {
+        display: flex;
+    }
+
+    .movieInfo .moviePosterBox {
+        flex: 0.35;
+    }
+
+    .movieInfo .contentBox {
+        flex: 0.65;
+    }
+
+    .container2 .actorBox {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .actorMoreBox .btnActorMore {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .reserveInfo .reserveDate {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 20px;
+    }
+
+    .reserveInfo .reserveTime {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+
+    }
+
+    .reserveInfo .reserveNonMemberInfo {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+        display: flex;
+    }
+}
+
+@media (max-width: 767px) {  /* 767 이하 */
+/* 
+    header {
+        position: static;
+        background-color: #000;
+    } */
+
+    .hadeNav ul li {
+        text-align: center;
+    }
+
+    /* 작은 화면 전용 설정 */
+    header .container-small {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+    }
+
+    /* 토글 버튼 스타일 */
+    .headerBar {
+        margin-right: 10px;
+        padding: 0;
+        border: none;
+        outline: none;
+        background: none;
+        font-size: 28px;
+        opacity: 0.5;
+        cursor: pointer;
+        color: white;
+    }
+
+    .headerBar:hover {
+        opacity: 0.3;
+    }
+
+    /* 작은 화면에선 메뉴 감추기 */
+    .hadeNav {
+        display: none;
+    }
+
+    .container2 .actorBox {
+        grid-template-columns: auto auto;
+        justify-content: center;
+        align-content: center;
+    }
+
+}

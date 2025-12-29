@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+    <script>
+        alert("{{ session_name }} - {{ session_vlaue }} 세션 생성")
+        location.href = '/session_list/';
+    </script>
+{% endblock %}

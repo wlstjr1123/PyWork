@@ -1,0 +1,4518 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 6000,
+    "height": 6000,
+    "scrollTop": -2746.9533,
+    "scrollLeft": -3065.62,
+    "zoomLevel": 0.82,
+    "show": 511,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "1HieXzMG5BaJNYsI89gH-",
+      "KKf_a2ubFPWMcnUDwp5eP",
+      "JRaJWD2lvysdm0yxxxKNI",
+      "np7ErMhWArUXkXZrmSrd3",
+      "hzEXFpZJknQ0f6R7boBvJ",
+      "TZke7g_qUuO3xESMoXD-S",
+      "OA3Ag-UnbDn2h5XQPgQlL",
+      "Mrh5dXbIsuGBhahAPYuL7",
+      "y5C-FJn80WGUZyji98-cY",
+      "wwqJzVHjDjyTJyHun0NeX",
+      "4Dpufnx2pXm-8Qg1QhUNl",
+      "W_wyVGIJJzSXf3f_3ibyi",
+      "2U06r-4uXR_BZly8YWBFY",
+      "DiV3wcgqYWurAL8LQF4ye",
+      "HAJGLdJ8kZ_8-ZfFbie7K",
+      "i-b3tVKb1o8D13Wb_y6o9",
+      "8QANO-0eBoD_Oi2F2D9Ul",
+      "3riMfm0egfUY_0CyeReee"
+    ],
+    "relationshipIds": [
+      "y50BlLX9SazETuzS0po1X",
+      "8t1qp2nEO-9fhKvau_nGd",
+      "tu97YzlSanEBAeV5PfVvF",
+      "vdTogkEAWr9X-ufczzZ2j",
+      "uxdEr7OlQRDR43fP2c9Dk",
+      "l5f26WicdFJgXVKw-bSOX",
+      "SfAAZp4hFqoP7Tp98H4iy",
+      "KJzRtVOwrExzRn9SSuHIE",
+      "9NH6z8m0ttejW4VMi4bLR",
+      "hbTs4AyfwrzbtTrEjei2Z",
+      "4O5vjOlmLQOOFEhLiRlFo",
+      "pfIg12J4SkFWb_zEOXyS6",
+      "c1AGr9DoCzmqxVFEiL-40",
+      "LYhgcG9Ix48C11_C8R7eS",
+      "OXkWWCc4EXGMF1kvLZ3cD",
+      "Emhht1EkWK3T6b2vNRSZg",
+      "d8jIhiEAmdJuYT4dtdOSl",
+      "T84Ar9c6pWXSQ2N8gT3Q0",
+      "tFzXC7rdx2LLU0WyheJ99"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "1HieXzMG5BaJNYsI89gH-": {
+        "id": "1HieXzMG5BaJNYsI89gH-",
+        "name": "ai_review",
+        "comment": "리뷰테이블",
+        "columnIds": [
+          "APfcM3JLEgKiIzE4YuR3W",
+          "uPDboDVXhKmyHuPAwzFuU",
+          "yrHHOtfaKX_Rv75eti32N",
+          "vMe_A_z1pYh7y520gEdYT",
+          "nigYXeqKdqwicdhtKqS59",
+          "w7aB4Sdw5wvK_3C5zNHxJ"
+        ],
+        "seqColumnIds": [
+          "APfcM3JLEgKiIzE4YuR3W",
+          "uPDboDVXhKmyHuPAwzFuU",
+          "yrHHOtfaKX_Rv75eti32N",
+          "vMe_A_z1pYh7y520gEdYT",
+          "nigYXeqKdqwicdhtKqS59",
+          "w7aB4Sdw5wvK_3C5zNHxJ"
+        ],
+        "ui": {
+          "x": 1448.8599,
+          "y": 3907.4188,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 62,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510407214,
+          "createAt": 1764230117027
+        }
+      },
+      "KKf_a2ubFPWMcnUDwp5eP": {
+        "id": "KKf_a2ubFPWMcnUDwp5eP",
+        "name": "department",
+        "comment": "진료과",
+        "columnIds": [
+          "35wrAnyooR5ApP8bBvSca",
+          "32dJLTqPiCqK_6jfOPXY_",
+          "MjA5plhF98JpOC2QJ8_vh"
+        ],
+        "seqColumnIds": [
+          "35wrAnyooR5ApP8bBvSca",
+          "32dJLTqPiCqK_6jfOPXY_",
+          "MjA5plhF98JpOC2QJ8_vh"
+        ],
+        "ui": {
+          "x": 1601.9736,
+          "y": 4182.6858,
+          "zIndex": 2,
+          "widthName": 64,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510385034,
+          "createAt": 1764230117029
+        }
+      },
+      "JRaJWD2lvysdm0yxxxKNI": {
+        "id": "JRaJWD2lvysdm0yxxxKNI",
+        "name": "dim_disease",
+        "comment": "질병 설명 테이블",
+        "columnIds": [
+          "fGHiyMyQwUWGZYQKQB3-q",
+          "Zbx0qMg5IOd4IkgJaoAGL",
+          "mHiGeEgz3UIWiw9Zv0KmI",
+          "gl4v9f_jwhEC_O2agHC2M",
+          "8BRucCyFfYf0kRC-vzCyI"
+        ],
+        "seqColumnIds": [
+          "fGHiyMyQwUWGZYQKQB3-q",
+          "Zbx0qMg5IOd4IkgJaoAGL",
+          "mHiGeEgz3UIWiw9Zv0KmI",
+          "gl4v9f_jwhEC_O2agHC2M",
+          "8BRucCyFfYf0kRC-vzCyI"
+        ],
+        "ui": {
+          "x": 4296.4081,
+          "y": 3955.1297,
+          "zIndex": 2,
+          "widthName": 66,
+          "widthComment": 93,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764546540684,
+          "createAt": 1764230117029
+        }
+      },
+      "np7ErMhWArUXkXZrmSrd3": {
+        "id": "np7ErMhWArUXkXZrmSrd3",
+        "name": "doctors",
+        "comment": "의사 테이블",
+        "columnIds": [
+          "uCRLXU_03gIa0oeNKKo-7",
+          "DmCJ9PdR7_lQBZ-ihsZJ_",
+          "fNm1bDc4mvVmCOv-V8hXx",
+          "UFv4zdqm9zxCp7BbcH0rR",
+          "0d1zWrSJ4saf41R7EhdiZ",
+          "0EKTkIWXtJhEQFIuqlX6g",
+          "Yqs2veyqNsa5efW4QrkcV"
+        ],
+        "seqColumnIds": [
+          "uCRLXU_03gIa0oeNKKo-7",
+          "DmCJ9PdR7_lQBZ-ihsZJ_",
+          "fNm1bDc4mvVmCOv-V8hXx",
+          "UFv4zdqm9zxCp7BbcH0rR",
+          "0d1zWrSJ4saf41R7EhdiZ",
+          "0EKTkIWXtJhEQFIuqlX6g",
+          "Yqs2veyqNsa5efW4QrkcV"
+        ],
+        "ui": {
+          "x": 2216.4226,
+          "y": 3986.3686,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 65,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510405291,
+          "createAt": 1764230117030
+        }
+      },
+      "hzEXFpZJknQ0f6R7boBvJ": {
+        "id": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "er_status",
+        "comment": "",
+        "columnIds": [
+          "wBnH_kOiwDNi_Qyqd4zJ0",
+          "T1MyaP2bWdWQsABqELRTO",
+          "Ll7Dcr7ARDRKXNds3UKZ9",
+          "ew4xmDknjd-fROV4yV-q6",
+          "FFTQas8rbYDer7Qkq_yDO",
+          "G_3BeDKcvYfqpJMMCFLYj",
+          "ExeGZzPgY1iWWoXdifMA_",
+          "P7wL6jh8g-RfpA0i5aGwA",
+          "JbkCm964SLc2EXox7uttZ",
+          "LAT0-aHNeUvu3CZtUBWpZ",
+          "CkIUmB9grkzFpDEh4m6rB",
+          "XyYdGtiLVlFkAtCdsASqH",
+          "4g2jVpCjfc3zVEnlW9ITP",
+          "mIT-54bssrKjnfMBqNcGQ",
+          "Izut8vm-0cXuLD5EseQyd",
+          "b38B1cj-O5bgnxxHO00CG",
+          "mbfK6dra2gf4VTElc0ce2",
+          "g496CxjGTpItFJ0c8vJ0b",
+          "WZviI57H7tLiR19xUdkz4",
+          "8siqaWBtUemXQR1LJMgyy",
+          "jIML0VhrSZ07S6mlKp2X4",
+          "MA1w30RZRBfrZE4dCsnlI",
+          "8sQbWLbU_DCiYwdmoMWYR"
+        ],
+        "seqColumnIds": [
+          "wBnH_kOiwDNi_Qyqd4zJ0",
+          "T1MyaP2bWdWQsABqELRTO",
+          "Ll7Dcr7ARDRKXNds3UKZ9",
+          "ew4xmDknjd-fROV4yV-q6",
+          "FFTQas8rbYDer7Qkq_yDO",
+          "G_3BeDKcvYfqpJMMCFLYj",
+          "ExeGZzPgY1iWWoXdifMA_",
+          "P7wL6jh8g-RfpA0i5aGwA",
+          "JbkCm964SLc2EXox7uttZ",
+          "LAT0-aHNeUvu3CZtUBWpZ",
+          "CkIUmB9grkzFpDEh4m6rB",
+          "XyYdGtiLVlFkAtCdsASqH",
+          "4g2jVpCjfc3zVEnlW9ITP",
+          "mIT-54bssrKjnfMBqNcGQ",
+          "Izut8vm-0cXuLD5EseQyd",
+          "b38B1cj-O5bgnxxHO00CG",
+          "mbfK6dra2gf4VTElc0ce2",
+          "g496CxjGTpItFJ0c8vJ0b",
+          "WZviI57H7tLiR19xUdkz4",
+          "8siqaWBtUemXQR1LJMgyy",
+          "jIML0VhrSZ07S6mlKp2X4",
+          "MA1w30RZRBfrZE4dCsnlI",
+          "8sQbWLbU_DCiYwdmoMWYR"
+        ],
+        "ui": {
+          "x": 1344.3143,
+          "y": 2716.384,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510410608,
+          "createAt": 1764230117030
+        }
+      },
+      "TZke7g_qUuO3xESMoXD-S": {
+        "id": "TZke7g_qUuO3xESMoXD-S",
+        "name": "hospital",
+        "comment": "",
+        "columnIds": [
+          "Quc325KKd0t69kGsztpw0",
+          "hxmenetjpsi9VqDNy3JKt",
+          "OdwGyvynL2E35m5Wa0PXf",
+          "Lct4Oiu1ppFfZU5CmrL2j",
+          "AWhVdTah7buLnOKSUTkxo",
+          "P2btL4P-SG4iW4YZyigC2",
+          "xBDBqW5O5EhbYqg1v0pRT",
+          "7guYsElJZf2Jpd-vRWYCL",
+          "29hqNJk_eJudViQj8tkpu",
+          "uZXHEMEcka66B6DyxHRlH"
+        ],
+        "seqColumnIds": [
+          "Quc325KKd0t69kGsztpw0",
+          "hxmenetjpsi9VqDNy3JKt",
+          "OdwGyvynL2E35m5Wa0PXf",
+          "Lct4Oiu1ppFfZU5CmrL2j",
+          "AWhVdTah7buLnOKSUTkxo",
+          "P2btL4P-SG4iW4YZyigC2",
+          "xBDBqW5O5EhbYqg1v0pRT",
+          "7guYsElJZf2Jpd-vRWYCL",
+          "29hqNJk_eJudViQj8tkpu",
+          "uZXHEMEcka66B6DyxHRlH"
+        ],
+        "ui": {
+          "x": 2266.1592369623268,
+          "y": 2826.217020812741,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510368133,
+          "createAt": 1764230117032
+        }
+      },
+      "OA3Ag-UnbDn2h5XQPgQlL": {
+        "id": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "infectious_stat",
+        "comment": "질병 테이블",
+        "columnIds": [
+          "ghju5ydIKn1kD7FsfEBKs",
+          "ud1_1qaCawx1PCcKc3BrK",
+          "bt62MF7Pn5z6C3fJikpaI",
+          "8e6LstRUo-q9J1HyK9CR4",
+          "lqlLKOrSPyeIZ03p8VVmt",
+          "rBgY-n4U5MSZJfoQzVuJg",
+          "_Q_Lp0ecL2w9_RCpLq_lJ",
+          "xD5d1X3SdacHE6XWC1-Y1",
+          "3nNTC3FmsfkyLsOEuXMan",
+          "b4i0KrH19KP5p0u662T1U",
+          "N4m-LVJNtngTsrr6F2NTA",
+          "uRQjYE3U-XwrAvqBQ4-EZ",
+          "QGhwixyVJ_Wc8qcaCX-62",
+          "vMOAM1FzrKcZ46BMw9-6Y"
+        ],
+        "seqColumnIds": [
+          "ghju5ydIKn1kD7FsfEBKs",
+          "ud1_1qaCawx1PCcKc3BrK",
+          "bt62MF7Pn5z6C3fJikpaI",
+          "8e6LstRUo-q9J1HyK9CR4",
+          "lqlLKOrSPyeIZ03p8VVmt",
+          "rBgY-n4U5MSZJfoQzVuJg",
+          "_Q_Lp0ecL2w9_RCpLq_lJ",
+          "xD5d1X3SdacHE6XWC1-Y1",
+          "3nNTC3FmsfkyLsOEuXMan",
+          "b4i0KrH19KP5p0u662T1U",
+          "N4m-LVJNtngTsrr6F2NTA",
+          "uRQjYE3U-XwrAvqBQ4-EZ",
+          "QGhwixyVJ_Wc8qcaCX-62",
+          "vMOAM1FzrKcZ46BMw9-6Y"
+        ],
+        "ui": {
+          "x": 4243.8408,
+          "y": 3331.7812,
+          "zIndex": 2,
+          "widthName": 77,
+          "widthComment": 65,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764546539836,
+          "createAt": 1764230117033
+        }
+      },
+      "Mrh5dXbIsuGBhahAPYuL7": {
+        "id": "Mrh5dXbIsuGBhahAPYuL7",
+        "name": "lab_data",
+        "comment": "검사항목",
+        "columnIds": [
+          "mfXoWIZVHXtiYMICKeg3S",
+          "cUgtYf76CpmKeHROphuAa",
+          "M__aWtNbrjQN2OASAntH0"
+        ],
+        "seqColumnIds": [
+          "mfXoWIZVHXtiYMICKeg3S",
+          "cUgtYf76CpmKeHROphuAa",
+          "M__aWtNbrjQN2OASAntH0"
+        ],
+        "ui": {
+          "x": 3320.716825496777,
+          "y": 2288.2307453826897,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510368133,
+          "createAt": 1764230117034
+        }
+      },
+      "y5C-FJn80WGUZyji98-cY": {
+        "id": "y5C-FJn80WGUZyji98-cY",
+        "name": "lab_orders",
+        "comment": "검사테이블",
+        "columnIds": [
+          "oQo-zptKV8qKmymzzU26o",
+          "M3CXiFzlKxWS95Ze1pqLR",
+          "vOasqfSrTCyFp_Lx0f3Ex",
+          "aG6L805wfshPEsqJ9IXSb",
+          "__D5A21taHwN-mvax2vri",
+          "v5SsDApnt4Kl_633hfy1M",
+          "uK8PSl5Hj_gsSD3aW7Gyf",
+          "tOkMRrdPCZKA0CfaJHSkp",
+          "PiNr4GTeCRgh9fAkcLjPw",
+          "DMwN-J6IgpQLTLgzUF33Y"
+        ],
+        "seqColumnIds": [
+          "oQo-zptKV8qKmymzzU26o",
+          "M3CXiFzlKxWS95Ze1pqLR",
+          "vOasqfSrTCyFp_Lx0f3Ex",
+          "aG6L805wfshPEsqJ9IXSb",
+          "__D5A21taHwN-mvax2vri",
+          "v5SsDApnt4Kl_633hfy1M",
+          "uK8PSl5Hj_gsSD3aW7Gyf",
+          "tOkMRrdPCZKA0CfaJHSkp",
+          "PiNr4GTeCRgh9fAkcLjPw",
+          "DMwN-J6IgpQLTLgzUF33Y"
+        ],
+        "ui": {
+          "x": 3092.0032,
+          "y": 2777.5712,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 62,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764904776064,
+          "createAt": 1764230117034
+        }
+      },
+      "wwqJzVHjDjyTJyHun0NeX": {
+        "id": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "medical_record",
+        "comment": "진료기록",
+        "columnIds": [
+          "_seNZfyiUBVp7JB-8ZCzR",
+          "SP_9pd-2KuGHb3gbbEzPK",
+          "iBAH4qBM5T_wchEadJcd8",
+          "nh6ttJeYuotkanmo2H9Ha",
+          "sSVvQ4Wp08K8MqZKTWTZL",
+          "9qpuDr_0mCLDeBL0LL-WR",
+          "8CoEi_i6stnQiNmlkmemn",
+          "zdrYPkPJRXbIWBK9VA48R",
+          "cuosKBZ3zO10_gmdubsZU",
+          "kDmFCUSZY6rzhruJ_2-Gn",
+          "qi9ceYP2dJhIi0IK1IwZx",
+          "ruBgzDUfU5i0YSNxSmh--"
+        ],
+        "seqColumnIds": [
+          "_seNZfyiUBVp7JB-8ZCzR",
+          "SP_9pd-2KuGHb3gbbEzPK",
+          "iBAH4qBM5T_wchEadJcd8",
+          "nh6ttJeYuotkanmo2H9Ha",
+          "sSVvQ4Wp08K8MqZKTWTZL",
+          "9qpuDr_0mCLDeBL0LL-WR",
+          "8CoEi_i6stnQiNmlkmemn",
+          "zdrYPkPJRXbIWBK9VA48R",
+          "cuosKBZ3zO10_gmdubsZU",
+          "kDmFCUSZY6rzhruJ_2-Gn",
+          "qi9ceYP2dJhIi0IK1IwZx",
+          "ruBgzDUfU5i0YSNxSmh--"
+        ],
+        "ui": {
+          "x": 2655.8489,
+          "y": 3380.9767,
+          "zIndex": 2,
+          "widthName": 82,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510870007,
+          "createAt": 1764230117035
+        }
+      },
+      "4Dpufnx2pXm-8Qg1QhUNl": {
+        "id": "4Dpufnx2pXm-8Qg1QhUNl",
+        "name": "medicine_data",
+        "comment": "처방 약품정보",
+        "columnIds": [
+          "ld2snTbAKpdt9PnwHpO8U",
+          "r2mf220zWSKh6INEaAz8Y",
+          "mbzFPjC1M-DgIc8uqb4ni",
+          "ZOxLMb6Y02HBfGPXSs279",
+          "IRfZc1jYI8AIW-OvPZX8p",
+          "OSZna1Ije-S6S_84GrfOS"
+        ],
+        "seqColumnIds": [
+          "ld2snTbAKpdt9PnwHpO8U",
+          "r2mf220zWSKh6INEaAz8Y",
+          "mbzFPjC1M-DgIc8uqb4ni",
+          "ZOxLMb6Y02HBfGPXSs279",
+          "IRfZc1jYI8AIW-OvPZX8p",
+          "OSZna1Ije-S6S_84GrfOS"
+        ],
+        "ui": {
+          "x": 1981.3342700707458,
+          "y": 2283.1118184139,
+          "zIndex": 2,
+          "widthName": 78,
+          "widthComment": 77,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510368133,
+          "createAt": 1764230117035
+        }
+      },
+      "W_wyVGIJJzSXf3f_3ibyi": {
+        "id": "W_wyVGIJJzSXf3f_3ibyi",
+        "name": "medicine_orders",
+        "comment": "처방 테이블",
+        "columnIds": [
+          "TwgWvpgTRq1QVMbj4kACa",
+          "T3_r6g9v40cFTse7zgqYK",
+          "ofhQ0oiXWhfmh5msAOcpu",
+          "3BL8cF9y0wDr7PbVhYaaq",
+          "OLOGybf_R7sq7fvxKBKOV",
+          "r9sw1kxVv6CUmxNGV0bFl",
+          "zjgGlUqRQVJCLOB47m1X2"
+        ],
+        "seqColumnIds": [
+          "TwgWvpgTRq1QVMbj4kACa",
+          "T3_r6g9v40cFTse7zgqYK",
+          "ofhQ0oiXWhfmh5msAOcpu",
+          "3BL8cF9y0wDr7PbVhYaaq",
+          "OLOGybf_R7sq7fvxKBKOV",
+          "r9sw1kxVv6CUmxNGV0bFl",
+          "zjgGlUqRQVJCLOB47m1X2"
+        ],
+        "ui": {
+          "x": 2599.1563538205864,
+          "y": 2225.9954670414572,
+          "zIndex": 2,
+          "widthName": 89,
+          "widthComment": 65,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510368133,
+          "createAt": 1764230117036
+        }
+      },
+      "2U06r-4uXR_BZly8YWBFY": {
+        "id": "2U06r-4uXR_BZly8YWBFY",
+        "name": "qna",
+        "comment": "QnA 테이블",
+        "columnIds": [
+          "mmPSGquCRKrFeQQCazAve",
+          "BKpEvC-kiGGkHQTVdS569",
+          "0mKZg4IJ6bObUe0UIDrxC",
+          "HlG4fGIxgRdvzRW1aA3tP",
+          "f1Y4mjz-nq9VDHuNqk1ao",
+          "wy5GtwqgtIJwsZ2vdz44w",
+          "tDiDRRIoYs0NHKtwRCY9I"
+        ],
+        "seqColumnIds": [
+          "mmPSGquCRKrFeQQCazAve",
+          "BKpEvC-kiGGkHQTVdS569",
+          "0mKZg4IJ6bObUe0UIDrxC",
+          "HlG4fGIxgRdvzRW1aA3tP",
+          "f1Y4mjz-nq9VDHuNqk1ao",
+          "wy5GtwqgtIJwsZ2vdz44w",
+          "tDiDRRIoYs0NHKtwRCY9I"
+        ],
+        "ui": {
+          "x": 3867.1405,
+          "y": 4200.3321,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 65,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510505820,
+          "createAt": 1764230117036
+        }
+      },
+      "DiV3wcgqYWurAL8LQF4ye": {
+        "id": "DiV3wcgqYWurAL8LQF4ye",
+        "name": "reservations",
+        "comment": "",
+        "columnIds": [
+          "dt_CnUYQtaT8zcxMbSnYu",
+          "zPrXz8KyuGV0zH9uFuCmA",
+          "flKKsdBKvVGLrmShXsk_L",
+          "XsvpbE1HWHcL55lC4eg7C",
+          "ahEzK-9Avd_6v4YCrgh1K",
+          "10vCy2pHFidcnbAUoEGKC",
+          "h0pj-gsx8-QEzFR6n2WlV",
+          "87RseOYWQ-_1c4xTy68uN"
+        ],
+        "seqColumnIds": [
+          "dt_CnUYQtaT8zcxMbSnYu",
+          "zPrXz8KyuGV0zH9uFuCmA",
+          "flKKsdBKvVGLrmShXsk_L",
+          "XsvpbE1HWHcL55lC4eg7C",
+          "ahEzK-9Avd_6v4YCrgh1K",
+          "10vCy2pHFidcnbAUoEGKC",
+          "h0pj-gsx8-QEzFR6n2WlV",
+          "87RseOYWQ-_1c4xTy68uN"
+        ],
+        "ui": {
+          "x": 3181.5071,
+          "y": 4728.1118,
+          "zIndex": 2,
+          "widthName": 66,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510517360,
+          "createAt": 1764230117036
+        }
+      },
+      "HAJGLdJ8kZ_8-ZfFbie7K": {
+        "id": "HAJGLdJ8kZ_8-ZfFbie7K",
+        "name": "time_slots",
+        "comment": "예약시간대 테이블",
+        "columnIds": [
+          "5sN475lp2mZoPysEPfBBU",
+          "C8vpNq-lYzlBTBg7jaqyz",
+          "q-OPI67fKzrnrBVdDIJAG",
+          "1fH22GbCgQv2YgwVHd1Ag",
+          "9mYMQMtX6g2tgeFP4-9Yq",
+          "uYvozbFE2HCpMt2qfsEyb",
+          "zRECT0UmNOem2ueIzVZUj",
+          "JSARC7jW8rfuYClRJ4WiI"
+        ],
+        "seqColumnIds": [
+          "5sN475lp2mZoPysEPfBBU",
+          "C8vpNq-lYzlBTBg7jaqyz",
+          "q-OPI67fKzrnrBVdDIJAG",
+          "1fH22GbCgQv2YgwVHd1Ag",
+          "9mYMQMtX6g2tgeFP4-9Yq",
+          "uYvozbFE2HCpMt2qfsEyb",
+          "zRECT0UmNOem2ueIzVZUj",
+          "JSARC7jW8rfuYClRJ4WiI"
+        ],
+        "ui": {
+          "x": 2455.14682576042,
+          "y": 4475.886907881468,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 101,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510368133,
+          "createAt": 1764230117037
+        }
+      },
+      "i-b3tVKb1o8D13Wb_y6o9": {
+        "id": "i-b3tVKb1o8D13Wb_y6o9",
+        "name": "treatment_procedures",
+        "comment": "치료기록",
+        "columnIds": [
+          "XeraLkCNMrmk8mdBlk0RN",
+          "PHFepKnEtp4O0sLT80Tx-",
+          "6QXAYX9R3o_N9c2qpdP5L",
+          "iPpkoqjjKjr94Yu7cclxm",
+          "Inqq-qRNkTczbD8Ca1dWu",
+          "VB9iyvBbQZs2o3qjcs0KN",
+          "DlABNOEFP_00hcHke3w8e",
+          "RIRxJqOB75KWPkzfyaC0y",
+          "1r-RRlihN_peIa7jg15I3"
+        ],
+        "seqColumnIds": [
+          "XeraLkCNMrmk8mdBlk0RN",
+          "PHFepKnEtp4O0sLT80Tx-",
+          "6QXAYX9R3o_N9c2qpdP5L",
+          "iPpkoqjjKjr94Yu7cclxm",
+          "Inqq-qRNkTczbD8Ca1dWu",
+          "VB9iyvBbQZs2o3qjcs0KN",
+          "DlABNOEFP_00hcHke3w8e",
+          "RIRxJqOB75KWPkzfyaC0y",
+          "1r-RRlihN_peIa7jg15I3"
+        ],
+        "ui": {
+          "x": 3468.3376,
+          "y": 3406.1691,
+          "zIndex": 2,
+          "widthName": 119,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764546538587,
+          "createAt": 1764230117037
+        }
+      },
+      "8QANO-0eBoD_Oi2F2D9Ul": {
+        "id": "8QANO-0eBoD_Oi2F2D9Ul",
+        "name": "user_favorite",
+        "comment": "",
+        "columnIds": [
+          "aJ26WyGGAjs86R50Dc57W",
+          "1O89uZoPnxVKdhWVEOFAz",
+          "umHOaw96ZIf_UXguwldff",
+          "W9v1GlsFv3blxbe0Zqj6G",
+          "rKIAbIRyByqKOjTv9inJP",
+          "TjE80sr58g-bG9UlnDxlS"
+        ],
+        "seqColumnIds": [
+          "aJ26WyGGAjs86R50Dc57W",
+          "1O89uZoPnxVKdhWVEOFAz",
+          "umHOaw96ZIf_UXguwldff",
+          "W9v1GlsFv3blxbe0Zqj6G",
+          "rKIAbIRyByqKOjTv9inJP",
+          "TjE80sr58g-bG9UlnDxlS"
+        ],
+        "ui": {
+          "x": 1835.4308,
+          "y": 3440.2623,
+          "zIndex": 2,
+          "widthName": 69,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764510412223,
+          "createAt": 1764230117038
+        }
+      },
+      "3riMfm0egfUY_0CyeReee": {
+        "id": "3riMfm0egfUY_0CyeReee",
+        "name": "users",
+        "comment": "사용자 테이블",
+        "columnIds": [
+          "7SFzTBDTpPeXqA4erPceT",
+          "MEMTAW53B4s4bOIkFBsMY",
+          "VEX0u6zOiGCqSxNSzhqJG",
+          "Y_THTDdn7avtHFPrztQuV",
+          "8IYOYQtsN4KVlnuk07Ldy",
+          "TGbKpWOyFIjOqDSpIVW9R",
+          "bKDV_o9sKfUHGnwwHHnX_",
+          "4GGR_b1MK3dSqave_RLB9",
+          "DcsKKd3jQzWxbnegljKpn",
+          "9trGE-vX_fO0fDcDmhrgk",
+          "X69JoRl53mq80v9H51STG",
+          "w48R2LK6twfT-j_pVbxRl",
+          "TWrsr-52h9B5Lqqypvkof",
+          "ZAhrFR5FybxidmbQc1jT_",
+          "aJ1DtX6QnrSYTGf7KFEuG",
+          "KYPd12x0DXOjBHHnevpf5"
+        ],
+        "seqColumnIds": [
+          "7SFzTBDTpPeXqA4erPceT",
+          "MEMTAW53B4s4bOIkFBsMY",
+          "VEX0u6zOiGCqSxNSzhqJG",
+          "Y_THTDdn7avtHFPrztQuV",
+          "8IYOYQtsN4KVlnuk07Ldy",
+          "TGbKpWOyFIjOqDSpIVW9R",
+          "bKDV_o9sKfUHGnwwHHnX_",
+          "4GGR_b1MK3dSqave_RLB9",
+          "DcsKKd3jQzWxbnegljKpn",
+          "9trGE-vX_fO0fDcDmhrgk",
+          "X69JoRl53mq80v9H51STG",
+          "w48R2LK6twfT-j_pVbxRl",
+          "TWrsr-52h9B5Lqqypvkof",
+          "ZAhrFR5FybxidmbQc1jT_",
+          "aJ1DtX6QnrSYTGf7KFEuG",
+          "KYPd12x0DXOjBHHnevpf5"
+        ],
+        "ui": {
+          "x": 3002.628,
+          "y": 3742.3035,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 77,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1764827505815,
+          "createAt": 1764230117038
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "APfcM3JLEgKiIzE4YuR3W": {
+        "id": "APfcM3JLEgKiIzE4YuR3W",
+        "tableId": "1HieXzMG5BaJNYsI89gH-",
+        "name": "rev_id",
+        "comment": "응급병원 리뷰 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 165,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117028,
+          "createAt": 1764230117028
+        }
+      },
+      "uPDboDVXhKmyHuPAwzFuU": {
+        "id": "uPDboDVXhKmyHuPAwzFuU",
+        "tableId": "1HieXzMG5BaJNYsI89gH-",
+        "name": "summary",
+        "comment": "AI 요약 결과",
+        "dataType": "TEXT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 68,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117028,
+          "createAt": 1764230117028
+        }
+      },
+      "yrHHOtfaKX_Rv75eti32N": {
+        "id": "yrHHOtfaKX_Rv75eti32N",
+        "tableId": "1HieXzMG5BaJNYsI89gH-",
+        "name": "positive_ratio",
+        "comment": "긍정 비율 0~1",
+        "dataType": "FLOAT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 72,
+          "widthComment": 78,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117028,
+          "createAt": 1764230117028
+        }
+      },
+      "vMe_A_z1pYh7y520gEdYT": {
+        "id": "vMe_A_z1pYh7y520gEdYT",
+        "tableId": "1HieXzMG5BaJNYsI89gH-",
+        "name": "negative_ratio",
+        "comment": "부정 비율 0~1",
+        "dataType": "FLOAT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 76,
+          "widthComment": 78,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117028,
+          "createAt": 1764230117028
+        }
+      },
+      "nigYXeqKdqwicdhtKqS59": {
+        "id": "nigYXeqKdqwicdhtKqS59",
+        "tableId": "1HieXzMG5BaJNYsI89gH-",
+        "name": "last_updated",
+        "comment": "마지막 업데이트",
+        "dataType": "DATETIME",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 70,
+          "widthComment": 89,
+          "widthDataType": 60,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117028,
+          "createAt": 1764230117028
+        }
+      },
+      "w7aB4Sdw5wvK_3C5zNHxJ": {
+        "id": "w7aB4Sdw5wvK_3C5zNHxJ",
+        "tableId": "1HieXzMG5BaJNYsI89gH-",
+        "name": "er_id",
+        "comment": "응급병원 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 137,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117029,
+          "createAt": 1764230117029
+        }
+      },
+      "35wrAnyooR5ApP8bBvSca": {
+        "id": "35wrAnyooR5ApP8bBvSca",
+        "tableId": "KKf_a2ubFPWMcnUDwp5eP",
+        "name": "dep_id",
+        "comment": "진료과의 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 137,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117029,
+          "createAt": 1764230117029
+        }
+      },
+      "32dJLTqPiCqK_6jfOPXY_": {
+        "id": "32dJLTqPiCqK_6jfOPXY_",
+        "tableId": "KKf_a2ubFPWMcnUDwp5eP",
+        "name": "dep_name",
+        "comment": "과 이름",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117029,
+          "createAt": 1764230117029
+        }
+      },
+      "MjA5plhF98JpOC2QJ8_vh": {
+        "id": "MjA5plhF98JpOC2QJ8_vh",
+        "tableId": "KKf_a2ubFPWMcnUDwp5eP",
+        "name": "dep_code",
+        "comment": "진료과 코드",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 65,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117029,
+          "createAt": 1764230117029
+        }
+      },
+      "fGHiyMyQwUWGZYQKQB3-q": {
+        "id": "fGHiyMyQwUWGZYQKQB3-q",
+        "tableId": "JRaJWD2lvysdm0yxxxKNI",
+        "name": "disease_code",
+        "comment": "질병코드",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 72,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117029,
+          "createAt": 1764230117029
+        }
+      },
+      "Zbx0qMg5IOd4IkgJaoAGL": {
+        "id": "Zbx0qMg5IOd4IkgJaoAGL",
+        "tableId": "JRaJWD2lvysdm0yxxxKNI",
+        "name": "disease_name",
+        "comment": "질병이름",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 75,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117029,
+          "createAt": 1764230117029
+        }
+      },
+      "mHiGeEgz3UIWiw9Zv0KmI": {
+        "id": "mHiGeEgz3UIWiw9Zv0KmI",
+        "tableId": "JRaJWD2lvysdm0yxxxKNI",
+        "name": "icd_group_name",
+        "comment": "질병 분류(카테고리)",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 89,
+          "widthComment": 109,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117029,
+          "createAt": 1764230117029
+        }
+      },
+      "gl4v9f_jwhEC_O2agHC2M": {
+        "id": "gl4v9f_jwhEC_O2agHC2M",
+        "tableId": "JRaJWD2lvysdm0yxxxKNI",
+        "name": "ai_summary",
+        "comment": "AI가 생성한 설명",
+        "dataType": "TEXT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 65,
+          "widthComment": 92,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117029,
+          "createAt": 1764230117029
+        }
+      },
+      "8BRucCyFfYf0kRC-vzCyI": {
+        "id": "8BRucCyFfYf0kRC-vzCyI",
+        "tableId": "JRaJWD2lvysdm0yxxxKNI",
+        "name": "ai_updated_at",
+        "comment": "마지막 생성/수정 일",
+        "dataType": "DATETIME",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 76,
+          "widthComment": 109,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117029,
+          "createAt": 1764230117029
+        }
+      },
+      "uCRLXU_03gIa0oeNKKo-7": {
+        "id": "uCRLXU_03gIa0oeNKKo-7",
+        "tableId": "np7ErMhWArUXkXZrmSrd3",
+        "name": "doctor_id",
+        "comment": "의사의 고유 식별자(PK)",
+        "dataType": "int",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 125,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "DmCJ9PdR7_lQBZ-ihsZJ_": {
+        "id": "DmCJ9PdR7_lQBZ-ihsZJ_",
+        "tableId": "np7ErMhWArUXkXZrmSrd3",
+        "name": "license_no",
+        "comment": "의사면허",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "fNm1bDc4mvVmCOv-V8hXx": {
+        "id": "fNm1bDc4mvVmCOv-V8hXx",
+        "tableId": "np7ErMhWArUXkXZrmSrd3",
+        "name": "verified",
+        "comment": "승인여부(Y/N)",
+        "dataType": "boolean",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 78,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "UFv4zdqm9zxCp7BbcH0rR": {
+        "id": "UFv4zdqm9zxCp7BbcH0rR",
+        "tableId": "np7ErMhWArUXkXZrmSrd3",
+        "name": "memo",
+        "comment": "메모 내용",
+        "dataType": "TEXT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "0d1zWrSJ4saf41R7EhdiZ": {
+        "id": "0d1zWrSJ4saf41R7EhdiZ",
+        "tableId": "np7ErMhWArUXkXZrmSrd3",
+        "name": "hos_id",
+        "comment": "병원 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 113,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "0EKTkIWXtJhEQFIuqlX6g": {
+        "id": "0EKTkIWXtJhEQFIuqlX6g",
+        "tableId": "np7ErMhWArUXkXZrmSrd3",
+        "name": "user_id",
+        "comment": "회원의 고유 식별자(PK)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 125,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "Yqs2veyqNsa5efW4QrkcV": {
+        "id": "Yqs2veyqNsa5efW4QrkcV",
+        "tableId": "np7ErMhWArUXkXZrmSrd3",
+        "name": "dep_id",
+        "comment": "진료과의 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 137,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "wBnH_kOiwDNi_Qyqd4zJ0": {
+        "id": "wBnH_kOiwDNi_Qyqd4zJ0",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "er_id",
+        "comment": "응급병원 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 137,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "T1MyaP2bWdWQsABqELRTO": {
+        "id": "T1MyaP2bWdWQsABqELRTO",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "hvdate",
+        "comment": "API 기준 시간(입력일시)",
+        "dataType": "DATETIME",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 129,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "Ll7Dcr7ARDRKXNds3UKZ9": {
+        "id": "Ll7Dcr7ARDRKXNds3UKZ9",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "created_at",
+        "comment": "DB 저장 시각",
+        "dataType": "TIMESTAMP",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 72,
+          "widthDataType": 65,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "ew4xmDknjd-fROV4yV-q6": {
+        "id": "ew4xmDknjd-fROV4yV-q6",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "er_general_available",
+        "comment": "응급실 일반 가용",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 108,
+          "widthComment": 93,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "FFTQas8rbYDer7Qkq_yDO": {
+        "id": "FFTQas8rbYDer7Qkq_yDO",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "er_general_total",
+        "comment": "응급실 일반 총",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 86,
+          "widthComment": 81,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "G_3BeDKcvYfqpJMMCFLYj": {
+        "id": "G_3BeDKcvYfqpJMMCFLYj",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "er_child_available",
+        "comment": "소아 응급실 가용",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 94,
+          "widthComment": 93,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117030,
+          "createAt": 1764230117030
+        }
+      },
+      "ExeGZzPgY1iWWoXdifMA_": {
+        "id": "ExeGZzPgY1iWWoXdifMA_",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "er_child_total",
+        "comment": "소아 응급실 총",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 72,
+          "widthComment": 81,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117031,
+          "createAt": 1764230117031
+        }
+      },
+      "P7wL6jh8g-RfpA0i5aGwA": {
+        "id": "P7wL6jh8g-RfpA0i5aGwA",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "birth_available",
+        "comment": "분만실 가용",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 78,
+          "widthComment": 65,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117031,
+          "createAt": 1764230117031
+        }
+      },
+      "JbkCm964SLc2EXox7uttZ": {
+        "id": "JbkCm964SLc2EXox7uttZ",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "birth_total",
+        "comment": "분만실 총",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117031,
+          "createAt": 1764230117031
+        }
+      },
+      "LAT0-aHNeUvu3CZtUBWpZ": {
+        "id": "LAT0-aHNeUvu3CZtUBWpZ",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "negative_pressure_available",
+        "comment": "음압격리 가용",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 148,
+          "widthComment": 77,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117031,
+          "createAt": 1764230117031
+        }
+      },
+      "CkIUmB9grkzFpDEh4m6rB": {
+        "id": "CkIUmB9grkzFpDEh4m6rB",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "negative_pressure_total",
+        "comment": "음압격리 총",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 126,
+          "widthComment": 65,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117031,
+          "createAt": 1764230117031
+        }
+      },
+      "XyYdGtiLVlFkAtCdsASqH": {
+        "id": "XyYdGtiLVlFkAtCdsASqH",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "isolation_available",
+        "comment": "일반격리 가용",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 98,
+          "widthComment": 77,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117031,
+          "createAt": 1764230117031
+        }
+      },
+      "4g2jVpCjfc3zVEnlW9ITP": {
+        "id": "4g2jVpCjfc3zVEnlW9ITP",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "isolation_total",
+        "comment": "일반격리 총",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 76,
+          "widthComment": 65,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117031,
+          "createAt": 1764230117031
+        }
+      },
+      "mIT-54bssrKjnfMBqNcGQ": {
+        "id": "mIT-54bssrKjnfMBqNcGQ",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "cohort_available",
+        "comment": "코호트 격리 가용",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 88,
+          "widthComment": 93,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117031,
+          "createAt": 1764230117031
+        }
+      },
+      "Izut8vm-0cXuLD5EseQyd": {
+        "id": "Izut8vm-0cXuLD5EseQyd",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "cohort_total",
+        "comment": "코호트 격리 총",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 66,
+          "widthComment": 81,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117031,
+          "createAt": 1764230117031
+        }
+      },
+      "b38B1cj-O5bgnxxHO00CG": {
+        "id": "b38B1cj-O5bgnxxHO00CG",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "duty_emcls",
+        "comment": "응급의료기관 분류(센터/기관/시설)",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 61,
+          "widthComment": 190,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117031,
+          "createAt": 1764230117031
+        }
+      },
+      "mbfK6dra2gf4VTElc0ce2": {
+        "id": "mbfK6dra2gf4VTElc0ce2",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "has_ct",
+        "comment": "CT 가용 여부",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 70,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "g496CxjGTpItFJ0c8vJ0b": {
+        "id": "g496CxjGTpItFJ0c8vJ0b",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "has_mri",
+        "comment": "MRI 가용 여부",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 78,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "WZviI57H7tLiR19xUdkz4": {
+        "id": "WZviI57H7tLiR19xUdkz4",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "operating_room_total",
+        "comment": "수술실 총 수",
+        "dataType": "INT",
+        "default": "0",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 116,
+          "widthComment": 69,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "8siqaWBtUemXQR1LJMgyy": {
+        "id": "8siqaWBtUemXQR1LJMgyy",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "delivery_room_total",
+        "comment": "분만실 총 수",
+        "dataType": "INT",
+        "default": "0",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 69,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "jIML0VhrSZ07S6mlKp2X4": {
+        "id": "jIML0VhrSZ07S6mlKp2X4",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "icu_total",
+        "comment": "중환자실 총 수",
+        "dataType": "INT",
+        "default": "0",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 81,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "MA1w30RZRBfrZE4dCsnlI": {
+        "id": "MA1w30RZRBfrZE4dCsnlI",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "ventilator_available",
+        "comment": "인공호흡기 가용 여부",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 103,
+          "widthComment": 117,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "8sQbWLbU_DCiYwdmoMWYR": {
+        "id": "8sQbWLbU_DCiYwdmoMWYR",
+        "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+        "name": "fav_id",
+        "comment": "병원 즐겨찾기 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 165,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "Quc325KKd0t69kGsztpw0": {
+        "id": "Quc325KKd0t69kGsztpw0",
+        "tableId": "TZke7g_qUuO3xESMoXD-S",
+        "name": "hos_id",
+        "comment": "병원 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 113,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "hxmenetjpsi9VqDNy3JKt": {
+        "id": "hxmenetjpsi9VqDNy3JKt",
+        "tableId": "TZke7g_qUuO3xESMoXD-S",
+        "name": "hpid",
+        "comment": "공공데이터 병원 코드",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 117,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "OdwGyvynL2E35m5Wa0PXf": {
+        "id": "OdwGyvynL2E35m5Wa0PXf",
+        "tableId": "TZke7g_qUuO3xESMoXD-S",
+        "name": "name",
+        "comment": "병원명",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "Lct4Oiu1ppFfZU5CmrL2j": {
+        "id": "Lct4Oiu1ppFfZU5CmrL2j",
+        "tableId": "TZke7g_qUuO3xESMoXD-S",
+        "name": "address",
+        "comment": "병원 주소",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117032,
+          "createAt": 1764230117032
+        }
+      },
+      "AWhVdTah7buLnOKSUTkxo": {
+        "id": "AWhVdTah7buLnOKSUTkxo",
+        "tableId": "TZke7g_qUuO3xESMoXD-S",
+        "name": "lat",
+        "comment": "위도",
+        "dataType": "DOUBLE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "P2btL4P-SG4iW4YZyigC2": {
+        "id": "P2btL4P-SG4iW4YZyigC2",
+        "tableId": "TZke7g_qUuO3xESMoXD-S",
+        "name": "lng",
+        "comment": "경도",
+        "dataType": "DOUBLE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "xBDBqW5O5EhbYqg1v0pRT": {
+        "id": "xBDBqW5O5EhbYqg1v0pRT",
+        "tableId": "TZke7g_qUuO3xESMoXD-S",
+        "name": "rating",
+        "comment": "별점",
+        "dataType": "TINYINT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "7guYsElJZf2Jpd-vRWYCL": {
+        "id": "7guYsElJZf2Jpd-vRWYCL",
+        "tableId": "TZke7g_qUuO3xESMoXD-S",
+        "name": "created_at",
+        "comment": "DB 저장 시간",
+        "dataType": "TIMESTAMP",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 72,
+          "widthDataType": 65,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "29hqNJk_eJudViQj8tkpu": {
+        "id": "29hqNJk_eJudViQj8tkpu",
+        "tableId": "TZke7g_qUuO3xESMoXD-S",
+        "name": "hos_name",
+        "comment": "병원 공용 아이디",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 93,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "uZXHEMEcka66B6DyxHRlH": {
+        "id": "uZXHEMEcka66B6DyxHRlH",
+        "tableId": "TZke7g_qUuO3xESMoXD-S",
+        "name": "hos_password",
+        "comment": "병원 공용 아이디의 비번",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 76,
+          "widthComment": 132,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "ghju5ydIKn1kD7FsfEBKs": {
+        "id": "ghju5ydIKn1kD7FsfEBKs",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "infectious_id",
+        "comment": "질병 테이블 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 68,
+          "widthComment": 153,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "ud1_1qaCawx1PCcKc3BrK": {
+        "id": "ud1_1qaCawx1PCcKc3BrK",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "disease_code",
+        "comment": "질병코드",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 72,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "bt62MF7Pn5z6C3fJikpaI": {
+        "id": "bt62MF7Pn5z6C3fJikpaI",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "disease_name",
+        "comment": "질병이름",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 75,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "8e6LstRUo-q9J1HyK9CR4": {
+        "id": "8e6LstRUo-q9J1HyK9CR4",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "stat_date",
+        "comment": "날짜(일단위)",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 69,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "lqlLKOrSPyeIZ03p8VVmt": {
+        "id": "lqlLKOrSPyeIZ03p8VVmt",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "dim_type",
+        "comment": "GENDER, AGE, REGION",
+        "dataType": "ENUM",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 123,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "rBgY-n4U5MSZJfoQzVuJg": {
+        "id": "rBgY-n4U5MSZJfoQzVuJg",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "dim_code",
+        "comment": "축 통계 코드",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 69,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "_Q_Lp0ecL2w9_RCpLq_lJ": {
+        "id": "_Q_Lp0ecL2w9_RCpLq_lJ",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "dim_label",
+        "comment": "축 통계 이름",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 69,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "xD5d1X3SdacHE6XWC1-Y1": {
+        "id": "xD5d1X3SdacHE6XWC1-Y1",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "result_val",
+        "comment": "발생 건수",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "3nNTC3FmsfkyLsOEuXMan": {
+        "id": "3nNTC3FmsfkyLsOEuXMan",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "ptnt_val",
+        "comment": "환자값",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "b4i0KrH19KP5p0u662T1U": {
+        "id": "b4i0KrH19KP5p0u662T1U",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "dbtptnt_val",
+        "comment": "의사-환자",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "N4m-LVJNtngTsrr6F2NTA": {
+        "id": "N4m-LVJNtngTsrr6F2NTA",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "holder_val",
+        "comment": "병원체 보유자 값",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 93,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117033,
+          "createAt": 1764230117033
+        }
+      },
+      "uRQjYE3U-XwrAvqBQ4-EZ": {
+        "id": "uRQjYE3U-XwrAvqBQ4-EZ",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "created_at",
+        "comment": "생성날짜",
+        "dataType": "DATETIME",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "QGhwixyVJ_Wc8qcaCX-62": {
+        "id": "QGhwixyVJ_Wc8qcaCX-62",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "updated_at",
+        "comment": "수정날짜",
+        "dataType": "DATETIME",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "vMOAM1FzrKcZ46BMw9-6Y": {
+        "id": "vMOAM1FzrKcZ46BMw9-6Y",
+        "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+        "name": "disease_code",
+        "comment": "질병코드",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 72,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "mfXoWIZVHXtiYMICKeg3S": {
+        "id": "mfXoWIZVHXtiYMICKeg3S",
+        "tableId": "Mrh5dXbIsuGBhahAPYuL7",
+        "name": "lab_id",
+        "comment": "검사항목식별자",
+        "dataType": "int",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 86,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "cUgtYf76CpmKeHROphuAa": {
+        "id": "cUgtYf76CpmKeHROphuAa",
+        "tableId": "Mrh5dXbIsuGBhahAPYuL7",
+        "name": "lab_code",
+        "comment": "검사항목코드",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 74,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "M__aWtNbrjQN2OASAntH0": {
+        "id": "M__aWtNbrjQN2OASAntH0",
+        "tableId": "Mrh5dXbIsuGBhahAPYuL7",
+        "name": "lab_name",
+        "comment": "검사항목명",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 62,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "oQo-zptKV8qKmymzzU26o": {
+        "id": "oQo-zptKV8qKmymzzU26o",
+        "tableId": "y5C-FJn80WGUZyji98-cY",
+        "name": "lab_order_id",
+        "comment": "검사 오더의 고유 식별자",
+        "dataType": "int",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 67,
+          "widthComment": 132,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "M3CXiFzlKxWS95Ze1pqLR": {
+        "id": "M3CXiFzlKxWS95Ze1pqLR",
+        "tableId": "y5C-FJn80WGUZyji98-cY",
+        "name": "order_datetime",
+        "comment": "검사 오더가 시스템에 입력된 시점",
+        "dataType": "datetime",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 83,
+          "widthComment": 183,
+          "widthDataType": 60,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "vOasqfSrTCyFp_Lx0f3Ex": {
+        "id": "vOasqfSrTCyFp_Lx0f3Ex",
+        "tableId": "y5C-FJn80WGUZyji98-cY",
+        "name": "status",
+        "comment": "검사 진행 상태 (e.g., PENDING, SAMPLED, COMPLETED)",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 296,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "aG6L805wfshPEsqJ9IXSb": {
+        "id": "aG6L805wfshPEsqJ9IXSb",
+        "tableId": "y5C-FJn80WGUZyji98-cY",
+        "name": "status_datetime",
+        "comment": "진행 상태 변경 시간",
+        "dataType": "datetime",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 108,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "__D5A21taHwN-mvax2vri": {
+        "id": "__D5A21taHwN-mvax2vri",
+        "tableId": "y5C-FJn80WGUZyji98-cY",
+        "name": "requisition_note",
+        "comment": "검사에 대한 의사의 추가 요청/특이사항 메모",
+        "dataType": "text",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 87,
+          "widthComment": 239,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "v5SsDApnt4Kl_633hfy1M": {
+        "id": "v5SsDApnt4Kl_633hfy1M",
+        "tableId": "y5C-FJn80WGUZyji98-cY",
+        "name": "is_urgent",
+        "comment": "응급(STAT) 검사 여부 (TRUE/FALSE)",
+        "dataType": "boolean",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 187,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "uK8PSl5Hj_gsSD3aW7Gyf": {
+        "id": "uK8PSl5Hj_gsSD3aW7Gyf",
+        "tableId": "y5C-FJn80WGUZyji98-cY",
+        "name": "lab_cd",
+        "comment": "검사 항목 코드",
+        "dataType": "varchar(10)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 81,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "tOkMRrdPCZKA0CfaJHSkp": {
+        "id": "tOkMRrdPCZKA0CfaJHSkp",
+        "tableId": "y5C-FJn80WGUZyji98-cY",
+        "name": "lab_nm",
+        "comment": "검사 항목명",
+        "dataType": "varchar(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 65,
+          "widthDataType": 67,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117034,
+          "createAt": 1764230117034
+        }
+      },
+      "PiNr4GTeCRgh9fAkcLjPw": {
+        "id": "PiNr4GTeCRgh9fAkcLjPw",
+        "tableId": "y5C-FJn80WGUZyji98-cY",
+        "name": "specimen_cd",
+        "comment": "검체 유형 코드 (예: BLD: 혈액, URN: 소변)",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 70,
+          "widthComment": 220,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "DMwN-J6IgpQLTLgzUF33Y": {
+        "id": "DMwN-J6IgpQLTLgzUF33Y",
+        "tableId": "y5C-FJn80WGUZyji98-cY",
+        "name": "medical_record_id",
+        "comment": "진료 기록의 고유 식별자 (primary key)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 97,
+          "widthComment": 204,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "_seNZfyiUBVp7JB-8ZCzR": {
+        "id": "_seNZfyiUBVp7JB-8ZCzR",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "medical_record_id",
+        "comment": "진료 기록의 고유 식별자 (primary key)",
+        "dataType": "int",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 97,
+          "widthComment": 204,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "SP_9pd-2KuGHb3gbbEzPK": {
+        "id": "SP_9pd-2KuGHb3gbbEzPK",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "record_type",
+        "comment": "기록 유형 (e.g., progress_note, h&p, consult_note)",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 64,
+          "widthComment": 266,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "iBAH4qBM5T_wchEadJcd8": {
+        "id": "iBAH4qBM5T_wchEadJcd8",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "ptnt_div_cd",
+        "comment": "환자 분류 (i: 입원, o: 외래, e: 응급)",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 181,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "nh6ttJeYuotkanmo2H9Ha": {
+        "id": "nh6ttJeYuotkanmo2H9Ha",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "record_datetime",
+        "comment": "기록 작성 시점",
+        "dataType": "datetime",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 88,
+          "widthComment": 81,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "sSVvQ4Wp08K8MqZKTWTZL": {
+        "id": "sSVvQ4Wp08K8MqZKTWTZL",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "record_content",
+        "comment": "진료 기록의 실제 내용 (주로 텍스트)",
+        "dataType": "text",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 82,
+          "widthComment": 194,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "9qpuDr_0mCLDeBL0LL-WR": {
+        "id": "9qpuDr_0mCLDeBL0LL-WR",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "subjective",
+        "comment": "S(주관적 자료)",
+        "dataType": "text",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 79,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "8CoEi_i6stnQiNmlkmemn": {
+        "id": "8CoEi_i6stnQiNmlkmemn",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "objective",
+        "comment": "O(객관적 자료)",
+        "dataType": "text",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 82,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "zdrYPkPJRXbIWBK9VA48R": {
+        "id": "zdrYPkPJRXbIWBK9VA48R",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "assessment",
+        "comment": "A(평가)",
+        "dataType": "text",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "cuosKBZ3zO10_gmdubsZU": {
+        "id": "cuosKBZ3zO10_gmdubsZU",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "plan",
+        "comment": "p(계획)",
+        "dataType": "text",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "kDmFCUSZY6rzhruJ_2-Gn": {
+        "id": "kDmFCUSZY6rzhruJ_2-Gn",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "doctor_id",
+        "comment": "의사의 고유 식별자(PK)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 125,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "qi9ceYP2dJhIi0IK1IwZx": {
+        "id": "qi9ceYP2dJhIi0IK1IwZx",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "user_id",
+        "comment": "회원의 고유 식별자(PK)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 125,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "ruBgzDUfU5i0YSNxSmh--": {
+        "id": "ruBgzDUfU5i0YSNxSmh--",
+        "tableId": "wwqJzVHjDjyTJyHun0NeX",
+        "name": "hos_id",
+        "comment": "병원 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 113,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "ld2snTbAKpdt9PnwHpO8U": {
+        "id": "ld2snTbAKpdt9PnwHpO8U",
+        "tableId": "4Dpufnx2pXm-8Qg1QhUNl",
+        "name": "md_id",
+        "comment": "처방 약품정보 식별자",
+        "dataType": "int",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 117,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "r2mf220zWSKh6INEaAz8Y": {
+        "id": "r2mf220zWSKh6INEaAz8Y",
+        "tableId": "4Dpufnx2pXm-8Qg1QhUNl",
+        "name": "order_code",
+        "comment": "처방 항목의 표준화된 코드 (약품코드, 검사코드 등)",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 272,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "mbzFPjC1M-DgIc8uqb4ni": {
+        "id": "mbzFPjC1M-DgIc8uqb4ni",
+        "tableId": "4Dpufnx2pXm-8Qg1QhUNl",
+        "name": "order_name",
+        "comment": "처방 항목의 명칭",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 65,
+          "widthComment": 93,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "ZOxLMb6Y02HBfGPXSs279": {
+        "id": "ZOxLMb6Y02HBfGPXSs279",
+        "tableId": "4Dpufnx2pXm-8Qg1QhUNl",
+        "name": "dose",
+        "comment": "용량",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117035,
+          "createAt": 1764230117035
+        }
+      },
+      "IRfZc1jYI8AIW-OvPZX8p": {
+        "id": "IRfZc1jYI8AIW-OvPZX8p",
+        "tableId": "4Dpufnx2pXm-8Qg1QhUNl",
+        "name": "frequency",
+        "comment": "투약빈도",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "OSZna1Ije-S6S_84GrfOS": {
+        "id": "OSZna1Ije-S6S_84GrfOS",
+        "tableId": "4Dpufnx2pXm-8Qg1QhUNl",
+        "name": "order_id",
+        "comment": "오더의 고유 식별자 (Primary Key)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 177,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "TwgWvpgTRq1QVMbj4kACa": {
+        "id": "TwgWvpgTRq1QVMbj4kACa",
+        "tableId": "W_wyVGIJJzSXf3f_3ibyi",
+        "name": "order_id",
+        "comment": "오더의 고유 식별자 (Primary Key)",
+        "dataType": "int",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 177,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "T3_r6g9v40cFTse7zgqYK": {
+        "id": "T3_r6g9v40cFTse7zgqYK",
+        "tableId": "W_wyVGIJJzSXf3f_3ibyi",
+        "name": "order_datetime",
+        "comment": "오더가 시스템에 입력된 시점",
+        "dataType": "datetime",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 83,
+          "widthComment": 156,
+          "widthDataType": 60,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "ofhQ0oiXWhfmh5msAOcpu": {
+        "id": "ofhQ0oiXWhfmh5msAOcpu",
+        "tableId": "W_wyVGIJJzSXf3f_3ibyi",
+        "name": "status",
+        "comment": "처방 상태 (01: 오더, 05: 조제 요청, 10: 조제 완료, 15: 투여 완료)",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 335,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "3BL8cF9y0wDr7PbVhYaaq": {
+        "id": "3BL8cF9y0wDr7PbVhYaaq",
+        "tableId": "W_wyVGIJJzSXf3f_3ibyi",
+        "name": "start_datetime",
+        "comment": "오더의 적용 시작 시점",
+        "dataType": "datetime",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 78,
+          "widthComment": 120,
+          "widthDataType": 60,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "OLOGybf_R7sq7fvxKBKOV": {
+        "id": "OLOGybf_R7sq7fvxKBKOV",
+        "tableId": "W_wyVGIJJzSXf3f_3ibyi",
+        "name": "stop_datetime",
+        "comment": "오더의 적용 종료 시점 또는 취소 시점",
+        "dataType": "datetime",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 77,
+          "widthComment": 202,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "r9sw1kxVv6CUmxNGV0bFl": {
+        "id": "r9sw1kxVv6CUmxNGV0bFl",
+        "tableId": "W_wyVGIJJzSXf3f_3ibyi",
+        "name": "notes",
+        "comment": "의사의 추가 지시 사항 또는 특이 사항",
+        "dataType": "text",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 202,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "zjgGlUqRQVJCLOB47m1X2": {
+        "id": "zjgGlUqRQVJCLOB47m1X2",
+        "tableId": "W_wyVGIJJzSXf3f_3ibyi",
+        "name": "medical_record_id",
+        "comment": "진료 기록의 고유 식별자 (primary key)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 97,
+          "widthComment": 204,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "mmPSGquCRKrFeQQCazAve": {
+        "id": "mmPSGquCRKrFeQQCazAve",
+        "tableId": "2U06r-4uXR_BZly8YWBFY",
+        "name": "qna_id",
+        "comment": "게시판의 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 137,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "BKpEvC-kiGGkHQTVdS569": {
+        "id": "BKpEvC-kiGGkHQTVdS569",
+        "tableId": "2U06r-4uXR_BZly8YWBFY",
+        "name": "title",
+        "comment": "게시글 제목",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 65,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "0mKZg4IJ6bObUe0UIDrxC": {
+        "id": "0mKZg4IJ6bObUe0UIDrxC",
+        "tableId": "2U06r-4uXR_BZly8YWBFY",
+        "name": "content",
+        "comment": "내용",
+        "dataType": "TEXT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "HlG4fGIxgRdvzRW1aA3tP": {
+        "id": "HlG4fGIxgRdvzRW1aA3tP",
+        "tableId": "2U06r-4uXR_BZly8YWBFY",
+        "name": "reply",
+        "comment": "답변",
+        "dataType": "TEXT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "f1Y4mjz-nq9VDHuNqk1ao": {
+        "id": "f1Y4mjz-nq9VDHuNqk1ao",
+        "tableId": "2U06r-4uXR_BZly8YWBFY",
+        "name": "created_at",
+        "comment": "작성 날짜",
+        "dataType": "DATETIME",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "wy5GtwqgtIJwsZ2vdz44w": {
+        "id": "wy5GtwqgtIJwsZ2vdz44w",
+        "tableId": "2U06r-4uXR_BZly8YWBFY",
+        "name": "privacy",
+        "comment": "공개/비공개 분기",
+        "dataType": "ENUM",
+        "default": "0",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 94,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "tDiDRRIoYs0NHKtwRCY9I": {
+        "id": "tDiDRRIoYs0NHKtwRCY9I",
+        "tableId": "2U06r-4uXR_BZly8YWBFY",
+        "name": "user_id",
+        "comment": "회원의 고유 식별자(PK)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 125,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "dt_CnUYQtaT8zcxMbSnYu": {
+        "id": "dt_CnUYQtaT8zcxMbSnYu",
+        "tableId": "DiV3wcgqYWurAL8LQF4ye",
+        "name": "reservation_id",
+        "comment": "예약 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 3,
+        "ui": {
+          "keys": 1,
+          "widthName": 76,
+          "widthComment": 113,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "zPrXz8KyuGV0zH9uFuCmA": {
+        "id": "zPrXz8KyuGV0zH9uFuCmA",
+        "tableId": "DiV3wcgqYWurAL8LQF4ye",
+        "name": "reserved_at",
+        "comment": "예약날짜/시간",
+        "dataType": "DATETIME",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 79,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117036,
+          "createAt": 1764230117036
+        }
+      },
+      "flKKsdBKvVGLrmShXsk_L": {
+        "id": "flKKsdBKvVGLrmShXsk_L",
+        "tableId": "DiV3wcgqYWurAL8LQF4ye",
+        "name": "reserved_end",
+        "comment": "예약 끝나는 날짜/시간",
+        "dataType": "DATETIME",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 72,
+          "widthComment": 121,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "XsvpbE1HWHcL55lC4eg7C": {
+        "id": "XsvpbE1HWHcL55lC4eg7C",
+        "tableId": "DiV3wcgqYWurAL8LQF4ye",
+        "name": "slot_type",
+        "comment": "스케줄 유형(진료,상담)",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 123,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "ahEzK-9Avd_6v4YCrgh1K": {
+        "id": "ahEzK-9Avd_6v4YCrgh1K",
+        "tableId": "DiV3wcgqYWurAL8LQF4ye",
+        "name": "created_at",
+        "comment": "생성시간",
+        "dataType": "DATETIME",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "10vCy2pHFidcnbAUoEGKC": {
+        "id": "10vCy2pHFidcnbAUoEGKC",
+        "tableId": "DiV3wcgqYWurAL8LQF4ye",
+        "name": "notes",
+        "comment": "메모(증상, 요청사항)",
+        "dataType": "TEXT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 111,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "h0pj-gsx8-QEzFR6n2WlV": {
+        "id": "h0pj-gsx8-QEzFR6n2WlV",
+        "tableId": "DiV3wcgqYWurAL8LQF4ye",
+        "name": "user_id",
+        "comment": "회원의 고유 식별자(PK)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 125,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "87RseOYWQ-_1c4xTy68uN": {
+        "id": "87RseOYWQ-_1c4xTy68uN",
+        "tableId": "DiV3wcgqYWurAL8LQF4ye",
+        "name": "slot_id",
+        "comment": "예약시간대 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 149,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "5sN475lp2mZoPysEPfBBU": {
+        "id": "5sN475lp2mZoPysEPfBBU",
+        "tableId": "HAJGLdJ8kZ_8-ZfFbie7K",
+        "name": "slot_id",
+        "comment": "예약시간대 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 149,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "C8vpNq-lYzlBTBg7jaqyz": {
+        "id": "C8vpNq-lYzlBTBg7jaqyz",
+        "tableId": "HAJGLdJ8kZ_8-ZfFbie7K",
+        "name": "slot_date",
+        "comment": "시간대 날짜",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 65,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "q-OPI67fKzrnrBVdDIJAG": {
+        "id": "q-OPI67fKzrnrBVdDIJAG",
+        "tableId": "HAJGLdJ8kZ_8-ZfFbie7K",
+        "name": "start_time",
+        "comment": "시간대 시작 시간",
+        "dataType": "TIME",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 93,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "1fH22GbCgQv2YgwVHd1Ag": {
+        "id": "1fH22GbCgQv2YgwVHd1Ag",
+        "tableId": "HAJGLdJ8kZ_8-ZfFbie7K",
+        "name": "end_time",
+        "comment": "시간대 끝 시간",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 81,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "9mYMQMtX6g2tgeFP4-9Yq": {
+        "id": "9mYMQMtX6g2tgeFP4-9Yq",
+        "tableId": "HAJGLdJ8kZ_8-ZfFbie7K",
+        "name": "status",
+        "comment": "예약 가능/불가능 분",
+        "dataType": "ENUM",
+        "default": "OPEN",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 109,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "uYvozbFE2HCpMt2qfsEyb": {
+        "id": "uYvozbFE2HCpMt2qfsEyb",
+        "tableId": "HAJGLdJ8kZ_8-ZfFbie7K",
+        "name": "capacity",
+        "comment": "",
+        "dataType": "INT",
+        "default": "1",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "zRECT0UmNOem2ueIzVZUj": {
+        "id": "zRECT0UmNOem2ueIzVZUj",
+        "tableId": "HAJGLdJ8kZ_8-ZfFbie7K",
+        "name": "created_at",
+        "comment": "",
+        "dataType": "DATETIME",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "JSARC7jW8rfuYClRJ4WiI": {
+        "id": "JSARC7jW8rfuYClRJ4WiI",
+        "tableId": "HAJGLdJ8kZ_8-ZfFbie7K",
+        "name": "doctor_id",
+        "comment": "의사의 고유 식별자(PK)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 125,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "XeraLkCNMrmk8mdBlk0RN": {
+        "id": "XeraLkCNMrmk8mdBlk0RN",
+        "tableId": "i-b3tVKb1o8D13Wb_y6o9",
+        "name": "treatment_id",
+        "comment": "치료/처치 기록의 고유 식별자 (primary key)",
+        "dataType": "int",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 69,
+          "widthComment": 233,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "PHFepKnEtp4O0sLT80Tx-": {
+        "id": "PHFepKnEtp4O0sLT80Tx-",
+        "tableId": "i-b3tVKb1o8D13Wb_y6o9",
+        "name": "procedure_code",
+        "comment": "시술/처치 항목의 표준 코드 (예: kcd, snomed)",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 87,
+          "widthComment": 244,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "6QXAYX9R3o_N9c2qpdP5L": {
+        "id": "6QXAYX9R3o_N9c2qpdP5L",
+        "tableId": "i-b3tVKb1o8D13Wb_y6o9",
+        "name": "procedure_name",
+        "comment": "시술/처치 항목 명칭",
+        "dataType": "varchar(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 91,
+          "widthComment": 109,
+          "widthDataType": 67,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "iPpkoqjjKjr94Yu7cclxm": {
+        "id": "iPpkoqjjKjr94Yu7cclxm",
+        "tableId": "i-b3tVKb1o8D13Wb_y6o9",
+        "name": "execution_datetime",
+        "comment": "치료/처치 시작 시각",
+        "dataType": "datetime",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 105,
+          "widthComment": 109,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "Inqq-qRNkTczbD8Ca1dWu": {
+        "id": "Inqq-qRNkTczbD8Ca1dWu",
+        "tableId": "i-b3tVKb1o8D13Wb_y6o9",
+        "name": "completion_datetime",
+        "comment": "치료/처치 완료 시각",
+        "dataType": "datetime",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 114,
+          "widthComment": 109,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117037,
+          "createAt": 1764230117037
+        }
+      },
+      "VB9iyvBbQZs2o3qjcs0KN": {
+        "id": "VB9iyvBbQZs2o3qjcs0KN",
+        "tableId": "i-b3tVKb1o8D13Wb_y6o9",
+        "name": "status",
+        "comment": "처치 진행 상태 (planned, in_progress, completed, failed)",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 298,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "DlABNOEFP_00hcHke3w8e": {
+        "id": "DlABNOEFP_00hcHke3w8e",
+        "tableId": "i-b3tVKb1o8D13Wb_y6o9",
+        "name": "treatment_site",
+        "comment": "시술/처치 부위 (예: right arm, left leg)",
+        "dataType": "varchar(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 77,
+          "widthComment": 202,
+          "widthDataType": 67,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "RIRxJqOB75KWPkzfyaC0y": {
+        "id": "RIRxJqOB75KWPkzfyaC0y",
+        "tableId": "i-b3tVKb1o8D13Wb_y6o9",
+        "name": "result_notes",
+        "comment": "치료/처치 과정 중 발생한 특이사항 또는 간략한 결과",
+        "dataType": "text",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 66,
+          "widthComment": 282,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "1r-RRlihN_peIa7jg15I3": {
+        "id": "1r-RRlihN_peIa7jg15I3",
+        "tableId": "i-b3tVKb1o8D13Wb_y6o9",
+        "name": "medical_record_id",
+        "comment": "진료 기록의 고유 식별자 (primary key)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 97,
+          "widthComment": 204,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "aJ26WyGGAjs86R50Dc57W": {
+        "id": "aJ26WyGGAjs86R50Dc57W",
+        "tableId": "8QANO-0eBoD_Oi2F2D9Ul",
+        "name": "fav_id",
+        "comment": "병원 즐겨찾기 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 165,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "1O89uZoPnxVKdhWVEOFAz": {
+        "id": "1O89uZoPnxVKdhWVEOFAz",
+        "tableId": "8QANO-0eBoD_Oi2F2D9Ul",
+        "name": "memo",
+        "comment": "메모",
+        "dataType": "TEXT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "umHOaw96ZIf_UXguwldff": {
+        "id": "umHOaw96ZIf_UXguwldff",
+        "tableId": "8QANO-0eBoD_Oi2F2D9Ul",
+        "name": "created_at",
+        "comment": "DB 저장 시간",
+        "dataType": "TIMESTAMP",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 72,
+          "widthDataType": 65,
+          "widthDefault": 122
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "W9v1GlsFv3blxbe0Zqj6G": {
+        "id": "W9v1GlsFv3blxbe0Zqj6G",
+        "tableId": "8QANO-0eBoD_Oi2F2D9Ul",
+        "name": "er_id",
+        "comment": "응급병원 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 137,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "rKIAbIRyByqKOjTv9inJP": {
+        "id": "rKIAbIRyByqKOjTv9inJP",
+        "tableId": "8QANO-0eBoD_Oi2F2D9Ul",
+        "name": "hos_id",
+        "comment": "병원 고유 식별자(PK)",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 113,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "TjE80sr58g-bG9UlnDxlS": {
+        "id": "TjE80sr58g-bG9UlnDxlS",
+        "tableId": "8QANO-0eBoD_Oi2F2D9Ul",
+        "name": "user_id",
+        "comment": "회원의 고유 식별자(PK)",
+        "dataType": "int",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 125,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "7SFzTBDTpPeXqA4erPceT": {
+        "id": "7SFzTBDTpPeXqA4erPceT",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "user_id",
+        "comment": "회원의 고유 식별자(PK)",
+        "dataType": "int",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 125,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "MEMTAW53B4s4bOIkFBsMY": {
+        "id": "MEMTAW53B4s4bOIkFBsMY",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "username",
+        "comment": "아이디",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "VEX0u6zOiGCqSxNSzhqJG": {
+        "id": "VEX0u6zOiGCqSxNSzhqJG",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "password",
+        "comment": "비밀번호",
+        "dataType": "varchar(255)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 67,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "Y_THTDdn7avtHFPrztQuV": {
+        "id": "Y_THTDdn7avtHFPrztQuV",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "name",
+        "comment": "이름",
+        "dataType": "varchar(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 67,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "8IYOYQtsN4KVlnuk07Ldy": {
+        "id": "8IYOYQtsN4KVlnuk07Ldy",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "gender",
+        "comment": "성별(M/W)",
+        "dataType": "char(1)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "TGbKpWOyFIjOqDSpIVW9R": {
+        "id": "TGbKpWOyFIjOqDSpIVW9R",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "phone",
+        "comment": "전화번호",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "bKDV_o9sKfUHGnwwHHnX_": {
+        "id": "bKDV_o9sKfUHGnwwHHnX_",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "email",
+        "comment": "이메일",
+        "dataType": "varchar(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 67,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "4GGR_b1MK3dSqave_RLB9": {
+        "id": "4GGR_b1MK3dSqave_RLB9",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "resident_reg_no",
+        "comment": "주민번호",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 86,
+          "widthComment": 60,
+          "widthDataType": 61,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "DcsKKd3jQzWxbnegljKpn": {
+        "id": "DcsKKd3jQzWxbnegljKpn",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "mail_confirm",
+        "comment": "광고성여부",
+        "dataType": "char(1)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 70,
+          "widthComment": 62,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "9trGE-vX_fO0fDcDmhrgk": {
+        "id": "9trGE-vX_fO0fDcDmhrgk",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "address",
+        "comment": "주소",
+        "dataType": "varchar(255)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 67,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "X69JoRl53mq80v9H51STG": {
+        "id": "X69JoRl53mq80v9H51STG",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "provider",
+        "comment": "kakao, naver, local 로 분기",
+        "dataType": "ENUM",
+        "default": "local",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 141,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "w48R2LK6twfT-j_pVbxRl": {
+        "id": "w48R2LK6twfT-j_pVbxRl",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "provider_id",
+        "comment": "카카오/네이버 고유 ID (sub)",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 61,
+          "widthComment": 150,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "TWrsr-52h9B5Lqqypvkof": {
+        "id": "TWrsr-52h9B5Lqqypvkof",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "provider_email",
+        "comment": "소셜에서 제공한 이메",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 80,
+          "widthComment": 117,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "ZAhrFR5FybxidmbQc1jT_": {
+        "id": "ZAhrFR5FybxidmbQc1jT_",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "role",
+        "comment": "관리자/간호사/의사/사용자 분기",
+        "dataType": "ENUM",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 175,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117038,
+          "createAt": 1764230117038
+        }
+      },
+      "aJ1DtX6QnrSYTGf7KFEuG": {
+        "id": "aJ1DtX6QnrSYTGf7KFEuG",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "withdrawal",
+        "comment": "0:회원, 1: 탈퇴",
+        "dataType": "ENUM",
+        "default": "0",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 77,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "KYPd12x0DXOjBHHnevpf5": {
+        "id": "KYPd12x0DXOjBHHnevpf5",
+        "tableId": "3riMfm0egfUY_0CyeReee",
+        "name": "created_at",
+        "comment": "생성날짜",
+        "dataType": "datetime",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      }
+    },
+    "relationshipEntities": {
+      "y50BlLX9SazETuzS0po1X": {
+        "id": "y50BlLX9SazETuzS0po1X",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+          "columnIds": [
+            "wBnH_kOiwDNi_Qyqd4zJ0"
+          ],
+          "x": 1520.0643,
+          "y": 3324.384,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "1HieXzMG5BaJNYsI89gH-",
+          "columnIds": [
+            "w7aB4Sdw5wvK_3C5zNHxJ"
+          ],
+          "x": 1749.3599,
+          "y": 3907.4188,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "8t1qp2nEO-9fhKvau_nGd": {
+        "id": "8t1qp2nEO-9fhKvau_nGd",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "TZke7g_qUuO3xESMoXD-S",
+          "columnIds": [
+            "Quc325KKd0t69kGsztpw0"
+          ],
+          "x": 2707.9092369623268,
+          "y": 3122.217020812741,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "np7ErMhWArUXkXZrmSrd3",
+          "columnIds": [
+            "0d1zWrSJ4saf41R7EhdiZ"
+          ],
+          "x": 2464.4226,
+          "y": 3986.3686,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "tu97YzlSanEBAeV5PfVvF": {
+        "id": "tu97YzlSanEBAeV5PfVvF",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "3riMfm0egfUY_0CyeReee",
+          "columnIds": [
+            "7SFzTBDTpPeXqA4erPceT"
+          ],
+          "x": 3002.628,
+          "y": 4072.3035,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "np7ErMhWArUXkXZrmSrd3",
+          "columnIds": [
+            "0EKTkIWXtJhEQFIuqlX6g"
+          ],
+          "x": 2712.4226,
+          "y": 4098.3686,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "vdTogkEAWr9X-ufczzZ2j": {
+        "id": "vdTogkEAWr9X-ufczzZ2j",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "KKf_a2ubFPWMcnUDwp5eP",
+          "columnIds": [
+            "35wrAnyooR5ApP8bBvSca"
+          ],
+          "x": 2117.9736000000003,
+          "y": 4246.6858,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "np7ErMhWArUXkXZrmSrd3",
+          "columnIds": [
+            "Yqs2veyqNsa5efW4QrkcV"
+          ],
+          "x": 2216.4226,
+          "y": 4098.3686,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "uxdEr7OlQRDR43fP2c9Dk": {
+        "id": "uxdEr7OlQRDR43fP2c9Dk",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "JRaJWD2lvysdm0yxxxKNI",
+          "columnIds": [
+            "fGHiyMyQwUWGZYQKQB3-q"
+          ],
+          "x": 4554.9081,
+          "y": 3955.1297,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "OA3Ag-UnbDn2h5XQPgQlL",
+          "columnIds": [
+            "ud1_1qaCawx1PCcKc3BrK"
+          ],
+          "x": 4548.3408,
+          "y": 3723.7812,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "l5f26WicdFJgXVKw-bSOX": {
+        "id": "l5f26WicdFJgXVKw-bSOX",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "wwqJzVHjDjyTJyHun0NeX",
+          "columnIds": [
+            "_seNZfyiUBVp7JB-8ZCzR"
+          ],
+          "x": 3207.515566666666,
+          "y": 3380.9767,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "y5C-FJn80WGUZyji98-cY",
+          "columnIds": [
+            "DMwN-J6IgpQLTLgzUF33Y"
+          ],
+          "x": 3092.0032,
+          "y": 2925.5712,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "SfAAZp4hFqoP7Tp98H4iy": {
+        "id": "SfAAZp4hFqoP7Tp98H4iy",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "np7ErMhWArUXkXZrmSrd3",
+          "columnIds": [
+            "uCRLXU_03gIa0oeNKKo-7"
+          ],
+          "x": 2712.4226,
+          "y": 4023.701933333333,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "wwqJzVHjDjyTJyHun0NeX",
+          "columnIds": [
+            "kDmFCUSZY6rzhruJ_2-Gn"
+          ],
+          "x": 2986.8489,
+          "y": 3724.9767,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "KJzRtVOwrExzRn9SSuHIE": {
+        "id": "KJzRtVOwrExzRn9SSuHIE",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "3riMfm0egfUY_0CyeReee",
+          "columnIds": [
+            "7SFzTBDTpPeXqA4erPceT"
+          ],
+          "x": 3292.628,
+          "y": 3742.3035,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "wwqJzVHjDjyTJyHun0NeX",
+          "columnIds": [
+            "qi9ceYP2dJhIi0IK1IwZx"
+          ],
+          "x": 3317.8489,
+          "y": 3638.9767,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "9NH6z8m0ttejW4VMi4bLR": {
+        "id": "9NH6z8m0ttejW4VMi4bLR",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "TZke7g_qUuO3xESMoXD-S",
+          "columnIds": [
+            "Quc325KKd0t69kGsztpw0"
+          ],
+          "x": 2855.1592369623268,
+          "y": 2974.217020812741,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "wwqJzVHjDjyTJyHun0NeX",
+          "columnIds": [
+            "ruBgzDUfU5i0YSNxSmh--"
+          ],
+          "x": 2766.182233333333,
+          "y": 3380.9767,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "hbTs4AyfwrzbtTrEjei2Z": {
+        "id": "hbTs4AyfwrzbtTrEjei2Z",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "W_wyVGIJJzSXf3f_3ibyi",
+          "columnIds": [
+            "TwgWvpgTRq1QVMbj4kACa"
+          ],
+          "x": 2599.1563538205864,
+          "y": 2337.9954670414572,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "4Dpufnx2pXm-8Qg1QhUNl",
+          "columnIds": [
+            "OSZna1Ije-S6S_84GrfOS"
+          ],
+          "x": 2617.334270070746,
+          "y": 2383.1118184139,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "4O5vjOlmLQOOFEhLiRlFo": {
+        "id": "4O5vjOlmLQOOFEhLiRlFo",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "wwqJzVHjDjyTJyHun0NeX",
+          "columnIds": [
+            "_seNZfyiUBVp7JB-8ZCzR"
+          ],
+          "x": 2986.8488999999995,
+          "y": 3380.9767,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "W_wyVGIJJzSXf3f_3ibyi",
+          "columnIds": [
+            "zjgGlUqRQVJCLOB47m1X2"
+          ],
+          "x": 2995.1563538205864,
+          "y": 2449.9954670414572,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1764230117039,
+          "createAt": 1764230117039
+        }
+      },
+      "pfIg12J4SkFWb_zEOXyS6": {
+        "id": "pfIg12J4SkFWb_zEOXyS6",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "3riMfm0egfUY_0CyeReee",
+          "columnIds": [
+            "7SFzTBDTpPeXqA4erPceT"
+          ],
+          "x": 3582.628,
+          "y": 3962.3035,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "2U06r-4uXR_BZly8YWBFY",
+          "columnIds": [
+            "tDiDRRIoYs0NHKtwRCY9I"
+          ],
+          "x": 3867.1405,
+          "y": 4312.3321,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1764230117040,
+          "createAt": 1764230117040
+        }
+      },
+      "c1AGr9DoCzmqxVFEiL-40": {
+        "id": "c1AGr9DoCzmqxVFEiL-40",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "3riMfm0egfUY_0CyeReee",
+          "columnIds": [
+            "7SFzTBDTpPeXqA4erPceT"
+          ],
+          "x": 3292.628,
+          "y": 4182.3035,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "DiV3wcgqYWurAL8LQF4ye",
+          "columnIds": [
+            "h0pj-gsx8-QEzFR6n2WlV"
+          ],
+          "x": 3474.0071,
+          "y": 4728.1118,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1764230117040,
+          "createAt": 1764230117040
+        }
+      },
+      "LYhgcG9Ix48C11_C8R7eS": {
+        "id": "LYhgcG9Ix48C11_C8R7eS",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "HAJGLdJ8kZ_8-ZfFbie7K",
+          "columnIds": [
+            "5sN475lp2mZoPysEPfBBU"
+          ],
+          "x": 3024.14682576042,
+          "y": 4599.886907881468,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "DiV3wcgqYWurAL8LQF4ye",
+          "columnIds": [
+            "87RseOYWQ-_1c4xTy68uN"
+          ],
+          "x": 3181.5071,
+          "y": 4852.1118,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1764230117040,
+          "createAt": 1764230117040
+        }
+      },
+      "OXkWWCc4EXGMF1kvLZ3cD": {
+        "id": "OXkWWCc4EXGMF1kvLZ3cD",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "np7ErMhWArUXkXZrmSrd3",
+          "columnIds": [
+            "uCRLXU_03gIa0oeNKKo-7"
+          ],
+          "x": 2712.4226,
+          "y": 4173.035266666667,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "HAJGLdJ8kZ_8-ZfFbie7K",
+          "columnIds": [
+            "JSARC7jW8rfuYClRJ4WiI"
+          ],
+          "x": 2739.64682576042,
+          "y": 4475.886907881468,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1764230117040,
+          "createAt": 1764230117040
+        }
+      },
+      "Emhht1EkWK3T6b2vNRSZg": {
+        "id": "Emhht1EkWK3T6b2vNRSZg",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "wwqJzVHjDjyTJyHun0NeX",
+          "columnIds": [
+            "_seNZfyiUBVp7JB-8ZCzR"
+          ],
+          "x": 3317.8489,
+          "y": 3466.9767,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "i-b3tVKb1o8D13Wb_y6o9",
+          "columnIds": [
+            "1r-RRlihN_peIa7jg15I3"
+          ],
+          "x": 3468.3376,
+          "y": 3542.1691,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1764230117040,
+          "createAt": 1764230117040
+        }
+      },
+      "d8jIhiEAmdJuYT4dtdOSl": {
+        "id": "d8jIhiEAmdJuYT4dtdOSl",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "hzEXFpZJknQ0f6R7boBvJ",
+          "columnIds": [
+            "wBnH_kOiwDNi_Qyqd4zJ0"
+          ],
+          "x": 1871.5643,
+          "y": 3324.384,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "8QANO-0eBoD_Oi2F2D9Ul",
+          "columnIds": [
+            "W9v1GlsFv3blxbe0Zqj6G"
+          ],
+          "x": 1835.4308,
+          "y": 3540.2623,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1764230117040,
+          "createAt": 1764230117040
+        }
+      },
+      "T84Ar9c6pWXSQ2N8gT3Q0": {
+        "id": "T84Ar9c6pWXSQ2N8gT3Q0",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "TZke7g_qUuO3xESMoXD-S",
+          "columnIds": [
+            "Quc325KKd0t69kGsztpw0"
+          ],
+          "x": 2413.4092369623268,
+          "y": 3122.217020812741,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "8QANO-0eBoD_Oi2F2D9Ul",
+          "columnIds": [
+            "rKIAbIRyByqKOjTv9inJP"
+          ],
+          "x": 2425.4308,
+          "y": 3490.2623,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1764230117040,
+          "createAt": 1764230117040
+        }
+      },
+      "tFzXC7rdx2LLU0WyheJ99": {
+        "id": "tFzXC7rdx2LLU0WyheJ99",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "3riMfm0egfUY_0CyeReee",
+          "columnIds": [
+            "7SFzTBDTpPeXqA4erPceT"
+          ],
+          "x": 3002.628,
+          "y": 3852.3035,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "8QANO-0eBoD_Oi2F2D9Ul",
+          "columnIds": [
+            "TjE80sr58g-bG9UlnDxlS"
+          ],
+          "x": 2425.4308,
+          "y": 3590.2623,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1764230117040,
+          "createAt": 1764230117040
+        }
+      }
+    },
+    "indexEntities": {},
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}

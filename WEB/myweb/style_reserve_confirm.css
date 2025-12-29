@@ -1,0 +1,202 @@
+@font-face {
+    font-family: 'Yangjin';
+    src: url('https://cdn.jsdelivr.net/gh/supernovice-lab/font@0.9/yangjin.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Daeojamjil';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil1Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    width: 100%;
+    background-color: black;
+}
+
+.logo {
+    display: inline-block;
+    line-height: 70px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+}
+
+.hadeNav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: none;
+}
+
+.hadeNav a {
+    display: block;
+    padding: 15px;
+    color: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+footer {
+    background-color: #000;
+}
+
+footer .container .company {
+    font-weight: bold;
+    color: #fff;
+    font-size: 12px;
+}
+
+footer .container .processingPolicy {
+    font-size: 12px;
+    font-weight: 500;
+    color: white;
+}
+
+footer .container .termsOfUse,
+footer .container .termsOfLocation,
+footer .container .legalNotice,
+footer .container .jobInformation {
+    font-size: 12px;
+    color: #aaa;
+}
+
+footer .container .termsOfUse,
+footer .container .termsOfLocation {
+    margin-right: 10px;
+}
+
+section {
+    width: 100%;
+}
+
+.nonMemberInfoBox .phoneNumBox,
+.nonMemberInfoBox .nameBox,
+.nonMemberInfoBox .passwordBox {
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.nonMemberInfoBox .buttonBox {
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: right;
+}
+
+table,th,td {
+  border : 1px solid black;
+  border-collapse: collapse;
+}
+th,td {
+  padding: 5px;
+}
+
+.nonMemberReserveInfoBox {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+@media (min-width: 768px) {  /* 768이상 */
+    header .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* 큰 화면 전용 설정 */
+    .headerBar {
+        display: none;
+    }
+
+    /* 큰 화면에선 메뉴 보이기 */
+    .hadeNav {
+        display: block !important;
+    }
+
+    footer .container {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    footer .container2 {
+        padding: 30px;
+    }
+
+    section .nonMemberInfoBox {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    section .nonMemberReserveInfoBox {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .hadeNav ul {
+        display: flex;
+    }
+}
+
+@media (max-width: 767px) {  /* 767 이하 */
+/* 
+    header {
+        position: static;
+        background-color: #000;
+    } */
+
+    .hadeNav ul li {
+        text-align: center;
+    }
+
+    /* 작은 화면 전용 설정 */
+    header .container-small {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+    }
+
+    /* 토글 버튼 스타일 */
+    .headerBar {
+        margin-right: 10px;
+        padding: 0;
+        border: none;
+        outline: none;
+        background: none;
+        font-size: 28px;
+        opacity: 0.5;
+        cursor: pointer;
+        color: white;
+    }
+
+    .headerBar:hover {
+        opacity: 0.3;
+    }
+
+    /* 작은 화면에선 메뉴 감추기 */
+    .hadeNav {
+        display: none;
+    }
+
+}

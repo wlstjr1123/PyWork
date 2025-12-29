@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>일별박스오피스 - 영화진흥위원회</title>
+<style>
+table,th,td {
+  border : 1px solid black;
+  border-collapse: collapse;
+}
+th,td {
+  padding: 5px;
+}
+</style>
+</head>
+<!-- 605cb4e83c1fb7504abfab446c6695f5 -->
+<!--
+■ 영화진흥위원회 : 일별 박스 오피스
+http://www.kobis.or.kr/kobisopenapi/homepg/apiservice/searchServiceInfo.do
+
+http://kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.xml  (XML)
+http://kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json  (JSON)
+	key : (발급키)
+	targetDt : (날짜yyyyMMdd)
+	multiMovieYn : 영화구분,  "Y" : 다양성 영화 "N" : 상업영화 (default : 전체)
+	repNationCd : 국내국외영화구분, "K": 한국영화 "F" : 외국영화 (default : 전체)
+	itemPerPage : 결과 row 의 개수 (default : "10", 최대 : "10")
+	
+샘플 기본 url
+
+XML 버젼
+http://kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.xml?key=f5eef3421c602c6cb7ea224104795888&targetDt=20120101
+
+JSON 버젼
+http://kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=f5eef3421c602c6cb7ea224104795888&targetDt=20120101
+
+↑ 위 기본 url 에 더하여 '영화구분', '국내국외영화구분' '출력ROW' 가 반영된 검색결과가 표시되어야 합니다
+-->
+<body>
+	<label>날짜: </label> <input id="date" type="date" /> <br>
+	<label>영화구분: </label>
+	<select id="gubun1" name="gubun1">
+		<option value="">전체</option>
+		<option value="N">상업영화</option>
+		<option value="Y">다양성영화</option>
+	</select><br>
+	<label>국내국외영화구분: </label>
+	<select id="gubun2" name="gubun2">
+		<option value="">전체</option>
+		<option value="K">국내영화</option>
+		<option value="F">외국영화</option>
+	</select><br>
+	<label>출력ROW: </label> <input id="row" type="number" min="1" max="10" value="10" />
+	<br>
+	<button id="getInfo" onclick="getInfo()">정보가져오기</button>
+	<button id="delete" onclick="removeTable()">지우기</button>
+
+	<hr/>
+
+	<table id="demoJSON"></table>
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+
+<script>
+	function getInfo() {
+		const date = document.getElementById('date').value.trim();
+		const gubun1 = document.getElementById('gubun1').value;
+		const gubun2 = document.getElementById('gubun2').value;
+		const row = document.getElementById('row').value;
+		
+		if (date == '') {
+			alert('날짜포맷이 맞지 않습니다.');
+			return;
+		}
+
+		if (!parseInt(row) || !(parseInt(row) >= 1 && parseInt(row) <= 10)) {
+			alert('출력ROW는 1 ~ 10 사이의 정수이여야 합니다.');
+			return;
+		}
+
+		let dateF = date.replace(/-/g, '');
+		let url = `http://kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=605cb4e83c1fb7504abfab446c6695f5&targetDt=${dateF}&multiMovieYn=${gubun1}&repNationCd=${gubun2}&itemPerPage=${row}`;
+		fetch(url)
+			.then(response => response.json())
+			.then(obj => parseJSON(obj));
+
+
+	}
+
+	function parseJSON(jsonObj){
+		let table = [];
+    	table.push("<tr><th>순위</th><th>영화명</th><th>누적관객수</th><th>전일대비순위증감</th></tr>");
+		console.log(jsonObj);
+		for (e of jsonObj.boxOfficeResult.dailyBoxOfficeList) {
+			table.push(`
+				<tr>
+					<td>${e.rank}</td>
+					<td>${e.movieNm}</td>
+					<td>${e.audiAcc}</td>
+					<td>${e.rankInten}</td>
+				</tr>
+			`);
+		}
+
+		document.getElementById('demoJSON').innerHTML = table.join('\n');
+	}
+
+	function removeTable(){
+		document.getElementById('demoJSON').removeChild(document.getElementById('demoJSON').childNodes[0]);
+	}
+</script>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

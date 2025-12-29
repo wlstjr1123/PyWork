@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block contents %}
+<div class="row mt-5">
+    <div class="col-12 text-center">
+        <h1>로그인</h1>
+    </div>
+</div>
+<div class="row mt-5">
+    <div class="col-12 text-danger">
+        {{ error }}
+    </div>
+</div>
+<div class="row mt-5">
+    <div class="col-12">
+        <form method="POST" action=".">
+            {% csrf_token %}
+            <!-- <div class="form-group">
+                <label for="username">사용자 이름</label>
+                <input type="text" class="form-control" id="username" name="username" placeholder="사용자이름">
+            </div>
+            <div class="form-group">
+                <label for="password">비밀번호</label>
+                <input type="password" class="form-control" id="password" name="password" placeholder="비밀번호">
+            </div> -->
+
+            <!-- 이 안의 필드를 django 의 Form 으로 채워보자 -->
+             {# {{ form.as_p }} #}
+             {% for field in form %} {# form 의 각 필드 별로 순환 #}
+             {# field 변수 안에는 필요한 정보들이 담겨 있다 #}
+                <div class="form-group mt-3">
+                    <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+                    <input type="{{ field.field.widget.input_type }}" class="form-control" id="{{ field.id_for_label }}" name="{{ field.name }}" placeholder="{{ field.label }}">
+                </div>
+                {% if field.errors %}
+                    <span class="text-danger">{{ field.errors }}</span>
+                {% endif %}
+             {% endfor %}
+            <button type="submit" class="btn btn-primary mt-3">로그인</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

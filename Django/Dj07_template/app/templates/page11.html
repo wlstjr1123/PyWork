@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}
+{{ title }}
+{% endblock %}
+
+{% block content %}
+<h1>{{ title }}</h1>
+<h3>{{ summary }}</h3>
+<h3>id: {{ id }}</h3>
+
+{{ block.super }} {# 부모쪽 content 가져올수 있다. #}
+<hr>
+
+<ul>
+    <li><a href="/ex07/">if</a></li>
+    <li><a href="/ex08/">for</a></li>
+    <li><a href="/ex09/">csrf</a></li>
+    <li><a href="/ex10/">extends</a></li>
+    <li><a href="/ex11/99">id:99</a></li>
+</ul>
+
+{# path name 값 지정 #}
+<ul>
+    <li><a href="{% url 'if' %}">if</a></li>
+    <li><a href="{% url 'for' %}">for</a></li>
+    <li><a href="{% url 'csrf' %}">csrf</a></li>
+    <li><a href="{% url 'extends' %}">extends</a></li>
+</ul>
+
+{# parameter 값 주기 #}
+<ul>
+    {% for v in value %}
+        <li><a href="{% url 'urltag' v %}">url 태그 {{ v }}</a></li>
+    {% endfor %}
+</ul>
+
+{% endblock %}
